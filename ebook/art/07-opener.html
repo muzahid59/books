@@ -1,0 +1,46 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="art.css">
+<style>body { width: 1600px; height: 1000px; }</style>
+<!-- অধ্যায় ৭ opener: a phone keyboard offering three next-word suggestions. No text. -->
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" xmlns="http://www.w3.org/2000/svg" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="1600" height="1000" fill="var(--paper)"/>
+  <!-- floating suggestion pills -->
+  <g stroke="var(--ink)" stroke-width="5">
+    <rect x="160" y="230" width="240" height="80" rx="40" fill="var(--tea-light)"/>
+    <rect x="200" y="380" width="200" height="80" rx="40" fill="var(--mango)"/>
+    <rect x="1200" y="300" width="240" height="80" rx="40" fill="var(--tea-light)"/>
+    <rect x="1180" y="460" width="180" height="80" rx="40" fill="var(--paper-dark)"/>
+  </g>
+  <g stroke="var(--ink)" stroke-width="5" stroke-dasharray="4 14" fill="none">
+    <path d="M410 300 C 480 320, 520 360, 560 380 M410 420 C 470 430, 520 450, 560 470 M1190 340 C 1120 360, 1080 380, 1040 400 M1170 500 C 1110 510, 1080 520, 1040 530"/>
+  </g>
+
+  <!-- phone -->
+  <rect x="560" y="60" width="480" height="920" rx="60" fill="var(--ink)"/>
+  <rect x="588" y="110" width="424" height="830" rx="30" fill="#fffaf2"/>
+  <!-- chat -->
+  <rect x="610" y="150" width="260" height="70" rx="30" fill="var(--paper-dark)"/>
+  <rect x="740" y="240" width="250" height="70" rx="30" fill="var(--teal)"/>
+  <rect x="610" y="330" width="200" height="70" rx="30" fill="var(--paper-dark)"/>
+  <!-- input line with cursor -->
+  <rect x="610" y="470" width="380" height="64" rx="32" fill="#ffffff" stroke="var(--ink)" stroke-width="4"/>
+  <rect x="630" y="492" width="120" height="20" rx="10" fill="var(--soft)" opacity="0.5"/>
+  <path d="M765 484 V520" stroke="var(--teal)" stroke-width="5"/>
+  <!-- suggestion strip -->
+  <rect x="588" y="560" width="424" height="76" fill="var(--paper-dark)"/>
+  <rect x="604" y="572" width="122" height="52" rx="14" fill="#ffffff"/>
+  <rect x="739" y="572" width="122" height="52" rx="14" fill="var(--mango)" stroke="var(--ink)" stroke-width="4"/>
+  <rect x="874" y="572" width="122" height="52" rx="14" fill="#ffffff"/>
+  <!-- keyboard -->
+  <g fill="#ffffff" stroke="var(--paper-dark)" stroke-width="3" id="keys"></g>
+</svg>
+<script>
+  const g = document.getElementById('keys');
+  const rows = [[10, 600], [9, 620], [7, 660]];
+  rows.forEach(([n, x0], r) => { for (let i = 0; i < n; i++) {
+    const e = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+    e.setAttribute('x', x0 + i * 40); e.setAttribute('y', 660 + r * 72); e.setAttribute('width', 34); e.setAttribute('height', 60); e.setAttribute('rx', 8); g.append(e); } });
+  const sp = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+  sp.setAttribute('x', 700); sp.setAttribute('y', 876); sp.setAttribute('width', 200); sp.setAttribute('height', 50); sp.setAttribute('rx', 10); g.append(sp);
+</script>

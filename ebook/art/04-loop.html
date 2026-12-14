@@ -1,0 +1,39 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="art.css">
+<style>body { width: 1600px; height: 900px; }</style>
+<!-- অধ্যায় ৪: the reinforcement learning loop, in লুকোচুরি terms -->
+<svg width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg" font-size="40">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="34" markerHeight="34" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--ink)"/>
+    </marker>
+    <marker id="arrt" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="34" markerHeight="34" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--teal)"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="900" fill="var(--paper)"/>
+
+  <g fill="#fffaf2" stroke="var(--ink)" stroke-width="5">
+    <rect x="80" y="300" width="420" height="260" rx="30"/>
+    <rect x="1100" y="300" width="420" height="260" rx="30"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="290" y="405" font-size="62" font-weight="700" fill="var(--red)">এজেন্ট</text>
+    <text x="290" y="480">যে শিখছে — তুমি</text>
+    <text x="1310" y="405" font-size="62" font-weight="700" fill="var(--tea)">পরিবেশ</text>
+    <text x="1310" y="480">পর্দা, খাট, সিঁড়ি</text>
+  </g>
+
+  <!-- action: top arc -->
+  <path d="M300 290 C 420 80, 1180 80, 1300 290" fill="none" stroke="var(--ink)" stroke-width="7" marker-end="url(#arr)"/>
+  <rect x="580" y="90" width="440" height="120" rx="20" fill="var(--paper)"/>
+  <text x="800" y="140" text-anchor="middle" font-size="54" font-weight="700">কাজ</text>
+  <text x="800" y="195" text-anchor="middle">দৌড়ানো, লুকানো</text>
+
+  <!-- reward: bottom arc -->
+  <path d="M1300 570 C 1180 780, 420 780, 300 570" fill="none" stroke="var(--teal)" stroke-width="7" marker-end="url(#arrt)"/>
+  <rect x="520" y="660" width="560" height="140" rx="20" fill="var(--paper)"/>
+  <text x="800" y="720" text-anchor="middle" font-size="54" font-weight="700" fill="var(--teal)">পুরস্কার বা শাস্তি</text>
+  <text x="800" y="780" text-anchor="middle">লুকিয়ে থাকলে +১, ধরা খেলে −১</text>
+</svg>

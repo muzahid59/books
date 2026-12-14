@@ -1,0 +1,51 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="art.css">
+<style>body { width: 1600px; height: 1000px; }</style>
+<!-- অধ্যায় ৬ opener: on a rickshaw, the phone scans a face and unlocks. No text. -->
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" xmlns="http://www.w3.org/2000/svg" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="1600" height="1000" fill="var(--paper)"/>
+  <circle cx="1380" cy="170" r="85" fill="var(--mango)" opacity="0.6"/>
+  <rect x="0" y="820" width="1600" height="180" fill="#cfc4b0"/>
+  <g fill="none" stroke="var(--soft)" stroke-width="6" opacity="0.6">
+    <path d="M60 300 H260 M100 360 H330 M40 420 H220"/>
+  </g>
+
+  <!-- rickshaw: hood, seat, wheels -->
+  <g stroke="var(--ink)" stroke-width="7">
+    <circle cx="420" cy="860" r="110" fill="var(--paper)"/>
+    <path d="M420 860 L420 750 M310 860 H530 M420 750 L340 940 M420 750 L500 940" fill="none" stroke-width="4" opacity="0.6"/>
+    <path d="M300 300 C 320 130, 700 110, 760 300 L 780 680 L 280 680 Z" fill="var(--teal)"/>
+    <path d="M330 320 C 350 190, 680 175, 725 320" fill="none" stroke="var(--paper)" stroke-width="10" opacity="0.5"/>
+    <rect x="270" y="660" width="540" height="70" rx="20" fill="var(--red)"/>
+    <path d="M780 700 L1000 760 L1050 900" fill="none"/>
+  </g>
+
+  <!-- passenger -->
+  <g stroke="var(--ink)" stroke-width="7">
+    <path d="M400 670 C 400 520, 640 520, 640 670 Z" fill="var(--mango)"/>
+    <circle cx="520" cy="430" r="85" fill="var(--tea-light)"/>
+    <path d="M435 420 C 420 330, 600 310, 610 400 C 590 360, 480 350, 450 420 Z" fill="var(--ink)"/>
+    <circle cx="555" cy="440" r="7" fill="var(--ink)" stroke="none"/>
+    <path d="M550 485 q 18 10 34 -4" fill="none" stroke-width="5"/>
+    <!-- arm holding the phone out -->
+    <path d="M610 600 C 700 600, 760 560, 800 500" fill="none" stroke-width="44"/>
+    <path d="M610 600 C 700 600, 760 560, 800 500" fill="none" stroke="var(--mango)" stroke-width="30"/>
+  </g>
+
+  <!-- phone, facing the passenger -->
+  <g transform="rotate(-12 860 440)">
+    <rect x="790" y="300" width="150" height="290" rx="24" fill="var(--ink)"/>
+    <rect x="802" y="320" width="126" height="250" rx="14" fill="#fffaf2"/>
+    <path d="M840 430 V405 a 25 25 0 0 1 50 0" fill="none" stroke="var(--teal)" stroke-width="9" transform="rotate(-20 865 405)"/>
+    <rect x="830" y="430" width="70" height="56" rx="10" fill="var(--teal)"/>
+  </g>
+  <circle cx="815" cy="525" r="26" fill="var(--tea-light)" stroke="var(--ink)" stroke-width="6"/>
+
+  <!-- scan lines from phone to face -->
+  <g fill="none" stroke="var(--mango)" stroke-width="7" stroke-dasharray="4 16">
+    <path d="M800 360 L610 340"/>
+    <path d="M800 420 L615 440"/>
+    <path d="M800 480 L600 520"/>
+  </g>
+</svg>

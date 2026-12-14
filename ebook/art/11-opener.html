@@ -1,0 +1,47 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="art.css">
+<style>body { width: 1600px; height: 1000px; }</style>
+<!-- অধ্যায় ১১ opener: one day from sunrise to moonrise; dotted data trails leave the phone all day. No text. -->
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" xmlns="http://www.w3.org/2000/svg" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1">
+      <stop offset="0" stop-color="#f8e2c0"/><stop offset="0.5" stop-color="var(--paper)"/><stop offset="1" stop-color="#cfd6e3"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <!-- the day's arc -->
+  <path d="M120 700 C 300 120, 1300 120, 1480 700" fill="none" stroke="var(--soft)" stroke-width="5" stroke-dasharray="6 18"/>
+  <circle cx="190" cy="560" r="70" fill="var(--mango)" stroke="var(--ink)" stroke-width="6"/>
+  <path d="M1330 330 a 70 70 0 1 0 50 120 a 56 56 0 1 1 -50 -120 z" fill="#fffaf2" stroke="var(--ink)" stroke-width="6"/>
+  <g fill="var(--ink)" opacity="0.5"><circle cx="1300" cy="360" r="5"/><circle cx="1380" cy="300" r="4"/><circle cx="1500" cy="380" r="4"/></g>
+
+  <!-- clouds where the data lands -->
+  <g fill="#ffffff" stroke="var(--ink)" stroke-width="6">
+    <path d="M430 300 a 50 50 0 0 1 90 -30 a 60 60 0 0 1 110 20 a 40 40 0 0 1 10 80 H450 a 40 40 0 0 1 -20 -70 z"/>
+    <path d="M730 200 a 50 50 0 0 1 90 -30 a 60 60 0 0 1 110 20 a 40 40 0 0 1 10 80 H750 a 40 40 0 0 1 -20 -70 z"/>
+    <path d="M1030 300 a 50 50 0 0 1 90 -30 a 60 60 0 0 1 110 20 a 40 40 0 0 1 10 80 H1050 a 40 40 0 0 1 -20 -70 z"/>
+  </g>
+
+  <!-- ground and houses -->
+  <rect x="0" y="760" width="1600" height="240" fill="var(--paper-dark)"/>
+  <g stroke="var(--ink)" stroke-width="6">
+    <path d="M60 760 V640 L150 580 L240 640 V760 Z" fill="var(--tea-light)"/>
+    <path d="M1340 760 V620 L1430 560 L1520 620 V760 Z" fill="var(--tea-light)"/>
+    <rect x="260" y="660" width="140" height="100" fill="#f0d7b6"/>
+    <rect x="1200" y="650" width="120" height="110" fill="#f0d7b6"/>
+  </g>
+
+  <!-- the phone and its trails -->
+  <g fill="none" stroke="var(--teal)" stroke-width="7" stroke-dasharray="2 16">
+    <path d="M760 690 C 700 560, 600 480, 540 400"/>
+    <path d="M800 680 C 800 520, 820 400, 835 300"/>
+    <path d="M840 690 C 900 560, 1040 480, 1110 400"/>
+    <path d="M740 720 C 600 700, 400 650, 330 660"/>
+    <path d="M860 720 C 1000 700, 1150 670, 1260 650"/>
+  </g>
+  <rect x="720" y="660" width="160" height="290" rx="26" fill="var(--ink)"/>
+  <rect x="733" y="680" width="134" height="250" rx="14" fill="#fffaf2"/>
+  <circle cx="800" cy="770" r="30" fill="var(--teal)" opacity="0.25"/>
+  <path d="M800 800 c -18 -22 -22 -34 -22 -44 a 22 22 0 0 1 44 0 c 0 10 -4 22 -22 44 z" fill="var(--red)" stroke="var(--ink)" stroke-width="4"/>
+</svg>

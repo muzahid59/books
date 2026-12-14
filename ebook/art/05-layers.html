@@ -1,0 +1,37 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="art.css">
+<style>body { width: 1600px; height: 900px; }</style>
+<!-- অধ্যায় ৫: input, hidden and output layers. Links are drawn by the script below. -->
+<svg width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg" font-size="40">
+  <rect width="1600" height="900" fill="var(--paper)"/>
+  <g id="links" stroke="var(--ink)" stroke-width="3" opacity="0.35"></g>
+  <g id="nodes" stroke="var(--ink)" stroke-width="5"></g>
+  <g text-anchor="end" font-weight="700">
+    <text x="310" y="254">রঙ</text>
+    <text x="310" y="424">নরম</text>
+    <text x="310" y="594">গন্ধ</text>
+  </g>
+  <g font-weight="700">
+    <text x="1290" y="339" fill="var(--teal)">পাকা</text>
+    <text x="1290" y="509" fill="var(--soft)">কাঁচা</text>
+  </g>
+  <g text-anchor="middle" font-weight="700" font-size="44">
+    <text x="400" y="800" fill="var(--teal)">ইনপুট স্তর</text>
+    <text x="800" y="800" fill="var(--tea)">হিডেন স্তর</text>
+    <text x="1200" y="800" fill="var(--red)">আউটপুট স্তর</text>
+  </g>
+  <rect x="690" y="70" width="220" height="650" rx="110" fill="none" stroke="var(--tea)" stroke-width="4" stroke-dasharray="14 12"/>
+</svg>
+<script>
+  const ns = 'http://www.w3.org/2000/svg';
+  const cols = [
+    { x: 400, ys: [240, 410, 580], fill: '#fffaf2' },
+    { x: 800, ys: [125, 235, 345, 455, 565, 675], fill: 'var(--mango)' },
+    { x: 1200, ys: [325, 495], fill: 'var(--teal)' },
+  ];
+  const el = (tag, a, parent) => { const e = document.createElementNS(ns, tag); for (const k in a) e.setAttribute(k, a[k]); document.getElementById(parent).append(e); };
+  for (let c = 0; c < 2; c++) for (const y1 of cols[c].ys) for (const y2 of cols[c + 1].ys)
+    el('line', { x1: cols[c].x, y1, x2: cols[c + 1].x, y2 }, 'links');
+  cols.forEach((c, ci) => c.ys.forEach((y, i) => el('circle', { cx: c.x, cy: y, r: 44, fill: ci === 2 && i === 1 ? '#fffaf2' : c.fill }, 'nodes')));
+</script>

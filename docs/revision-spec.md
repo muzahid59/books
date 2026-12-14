@@ -17,7 +17,9 @@
 | Chapter 11 — ভবিষ্যৎ | DONE (~1,840 words; reviewed by beta-reader, line-editor, fact-checker) |
 | Chapter 12 — ডেটা গোপনীয়তা (NEW) | DONE (~1,690 words; reviewed by beta-reader, line-editor, fact-checker) |
 | Chapter 13 — শব্দকোষ / Glossary (NEW) | DONE (45 terms, each pointing to its chapter) |
-| Final pass — transitions, navigation, merge | PARTLY DONE (transitions and site navigation done; .docx merge pending) |
+| Reference list (NEW, `13_সূত্র.md`) | DONE (163 sources grouped by chapter, from a fact-check pass over every chapter) |
+| Images | DONE (one opener per chapter + 11 diagrams; sources in `ebook/art/`, PNGs in `chapters-md/images/`) |
+| Final pass — transitions, navigation, EPUB | DONE (transitions and site navigation done; the .docx merge was dropped — the ebook is built as EPUB by `tools/build-epub.sh`) |
 
 ---
 
@@ -53,6 +55,8 @@ Revise the Bengali AI book implementing 10 beta reader recommendations. All edit
 ## Chapter Numbering
 
 "Chapter N" in this spec = **file number** (internal). Text the reader sees uses **book numbering = file number − 1** (ভূমিকা is unnumbered). E.g. file 04 (unsupervised) = অধ্যায় ৩, file 06 (neural networks) = অধ্যায় ৫, file 09 (real world) = অধ্যায় ৮. New chapters: file 12 = অধ্যায় ১১, file 13 (glossary) is unnumbered.
+
+The files have since been renumbered so that **file number = book number** (`00_ভূমিকা.md`, `01_…` = অধ্যায় ১ … `11_…` = অধ্যায় ১১, `12_শব্দকোষ.md`, `13_সূত্র.md`). "Chapter N" in the sections below still uses the old numbering.
 
 ## New chapters (12, 13)
 

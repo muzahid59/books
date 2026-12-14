@@ -1,0 +1,51 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="art.css">
+<style>body { width: 1600px; height: 900px; }</style>
+<svg width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg" font-size="44">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="34" markerHeight="34" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--ink)"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="900" fill="var(--paper)"/>
+
+  <!-- inputs -->
+  <g>
+    <rect x="60" y="120" width="330" height="120" rx="22" fill="#fffaf2" stroke="var(--ink)" stroke-width="5"/>
+    <text x="225" y="196" text-anchor="middle" font-weight="700">রঙ = ৮</text>
+    <rect x="60" y="390" width="330" height="120" rx="22" fill="#fffaf2" stroke="var(--ink)" stroke-width="5"/>
+    <text x="225" y="466" text-anchor="middle" font-weight="700">নরম = ৭</text>
+    <rect x="60" y="660" width="330" height="120" rx="22" fill="#fffaf2" stroke="var(--ink)" stroke-width="5"/>
+    <text x="225" y="736" text-anchor="middle" font-weight="700">গন্ধ = ৮</text>
+  </g>
+
+  <!-- weighted arrows: thicker = heavier weight; labels sit on the line -->
+  <g fill="none" stroke="var(--ink)" marker-end="url(#arr)">
+    <path d="M390 180 L 652 390" stroke-width="4"/>
+    <path d="M390 450 L 642 450" stroke-width="9"/>
+    <path d="M390 720 L 652 510" stroke-width="14"/>
+  </g>
+  <g font-size="40" fill="var(--tea)" font-weight="700" text-anchor="middle">
+    <rect x="432" y="250" width="180" height="64" rx="12" fill="var(--paper)"/><text x="522" y="296">×১ = ৮</text>
+    <rect x="422" y="418" width="200" height="64" rx="12" fill="var(--paper)"/><text x="522" y="464">×২ = ১৪</text>
+    <rect x="422" y="586" width="200" height="64" rx="12" fill="var(--paper)"/><text x="522" y="632">×৩ = ২৪</text>
+  </g>
+
+  <!-- node -->
+  <circle cx="800" cy="450" r="150" fill="var(--mango)" stroke="var(--ink)" stroke-width="6"/>
+  <text x="800" y="420" text-anchor="middle" font-size="40">যোগফল</text>
+  <text x="800" y="490" text-anchor="middle" font-size="64" font-weight="700">৪৬</text>
+  <text x="800" y="680" text-anchor="middle" font-size="40" fill="var(--ink)">পাস নম্বর ৩০ পার হলো?</text>
+
+  <!-- outputs -->
+  <path d="M950 410 C 1060 360, 1100 250, 1180 230" fill="none" stroke="var(--teal)" stroke-width="9" marker-end="url(#arr)"/>
+  <path d="M950 490 C 1060 540, 1100 650, 1180 670" fill="none" stroke="var(--soft)" stroke-width="4" stroke-dasharray="14 12" marker-end="url(#arr)"/>
+  <text x="1035" y="290" text-anchor="middle" font-size="36" fill="var(--teal)" font-weight="700">হ্যাঁ</text>
+  <text x="1110" y="560" text-anchor="middle" font-size="36" fill="var(--soft)">না</text>
+
+  <rect x="1200" y="160" width="340" height="140" rx="70" fill="var(--teal)" stroke="var(--ink)" stroke-width="5"/>
+  <text x="1370" y="250" text-anchor="middle" font-size="56" font-weight="700" fill="#fffaf2">পাকা ✔</text>
+  <rect x="1200" y="600" width="340" height="140" rx="70" fill="#fffaf2" stroke="var(--soft)" stroke-width="5" stroke-dasharray="14 10"/>
+  <text x="1370" y="690" text-anchor="middle" font-size="56" fill="var(--soft)">কাঁচা</text>
+</svg>

@@ -1,0 +1,44 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="art.css">
+<style>body { width: 1600px; height: 900px; }</style>
+<!-- অধ্যায় ১: ডেটা → ধরন → পূর্বাভাস, with the Dhaka jam example -->
+<svg width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg" font-size="42">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="34" markerHeight="34" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--ink)"/>
+    </marker>
+    <marker id="arrs" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="30" markerHeight="30" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--soft)"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="900" fill="var(--paper)"/>
+
+  <g fill="#fffaf2" stroke="var(--ink)" stroke-width="5">
+    <rect x="70" y="150" width="400" height="320" rx="26"/>
+    <rect x="600" y="150" width="400" height="320" rx="26"/>
+    <rect x="1130" y="150" width="400" height="320" rx="26"/>
+  </g>
+  <g text-anchor="middle" font-weight="700" font-size="66">
+    <text x="270" y="250" fill="var(--teal)">ডেটা</text>
+    <text x="800" y="250" fill="var(--tea)">ধরন</text>
+    <text x="1330" y="250" fill="var(--red)">পূর্বাভাস</text>
+  </g>
+  <g text-anchor="middle">
+    <text x="270" y="345">হাজারটা ফোন থেকে</text>
+    <text x="270" y="405">রাস্তার গতি</text>
+    <text x="800" y="345">বৃহস্পতিবার সন্ধ্যায়</text>
+    <text x="800" y="405">আসাদগেটে জ্যাম</text>
+    <text x="1330" y="345">ধানমন্ডি পৌঁছাতে</text>
+    <text x="1330" y="405" font-weight="700">'৫২ মিনিট'</text>
+  </g>
+
+  <g stroke="var(--ink)" stroke-width="7" marker-end="url(#arr)">
+    <path d="M478 310 H590"/>
+    <path d="M1008 310 H1120"/>
+  </g>
+
+  <path d="M1330 478 C 1330 720, 270 720, 270 486" fill="none" stroke="var(--soft)" stroke-width="5" stroke-dasharray="16 14" marker-end="url(#arrs)"/>
+  <rect x="560" y="640" width="480" height="70" rx="14" fill="var(--paper)"/>
+  <text x="800" y="690" text-anchor="middle" fill="var(--soft)">নতুন ডেটা আসতেই থাকে</text>
+</svg>

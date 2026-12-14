@@ -1,0 +1,76 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="art.css">
+<style>body { width: 1600px; height: 1000px; }</style>
+<!-- অধ্যায় ৮ opener: খালা's week as five panels — X-ray, loan, CV, ride, feed. A dotted line joins the days. No text. -->
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" xmlns="http://www.w3.org/2000/svg" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="1600" height="1000" fill="var(--paper)"/>
+  <path d="M100 200 H1500" stroke="var(--soft)" stroke-width="5" stroke-dasharray="4 16"/>
+  <g stroke="var(--ink)" stroke-width="5">
+    <circle cx="170" cy="200" r="22" fill="var(--teal)"/>
+    <circle cx="485" cy="200" r="22" fill="var(--mango)"/>
+    <circle cx="800" cy="200" r="22" fill="var(--tea-light)"/>
+    <circle cx="1115" cy="200" r="22" fill="var(--red)"/>
+    <circle cx="1430" cy="200" r="22" fill="var(--teal)"/>
+  </g>
+  <g fill="#fffaf2" stroke="var(--ink)" stroke-width="6">
+    <rect x="40" y="280" width="260" height="560" rx="24"/>
+    <rect x="355" y="280" width="260" height="560" rx="24"/>
+    <rect x="670" y="280" width="260" height="560" rx="24"/>
+    <rect x="985" y="280" width="260" height="560" rx="24"/>
+    <rect x="1300" y="280" width="260" height="560" rx="24"/>
+  </g>
+
+  <!-- 1: chest X-ray on a light box -->
+  <rect x="70" y="360" width="200" height="300" rx="10" fill="var(--ink)"/>
+  <g fill="none" stroke="#fffaf2" stroke-width="7" opacity="0.85">
+    <path d="M170 380 V640"/>
+    <path d="M165 420 C 120 410, 100 430, 95 450 M165 460 C 120 450, 100 470, 95 490 M165 500 C 120 490, 100 510, 95 530 M165 540 C 125 530, 105 550, 100 570"/>
+    <path d="M175 420 C 220 410, 240 430, 245 450 M175 460 C 220 450, 240 470, 245 490 M175 500 C 220 490, 240 510, 245 530 M175 540 C 215 530, 235 550, 240 570"/>
+  </g>
+  <circle cx="215" cy="600" r="16" fill="var(--red)"/>
+  <rect x="90" y="700" width="160" height="22" rx="11" fill="var(--paper-dark)"/>
+
+  <!-- 2: loan — a bank and coins -->
+  <g stroke="var(--ink)" stroke-width="6">
+    <path d="M390 450 L485 380 L580 450 Z" fill="var(--mango)"/>
+    <rect x="395" y="450" width="180" height="20" fill="var(--paper-dark)"/>
+    <path d="M415 470 V570 M465 470 V570 M505 470 V570 M555 470 V570" fill="none" stroke-width="12"/>
+    <rect x="385" y="570" width="200" height="24" fill="var(--paper-dark)"/>
+    <ellipse cx="440" cy="700" rx="46" ry="16" fill="var(--mango)"/>
+    <ellipse cx="440" cy="680" rx="46" ry="16" fill="var(--mango)"/>
+    <ellipse cx="440" cy="660" rx="46" ry="16" fill="var(--mango)"/>
+    <ellipse cx="535" cy="700" rx="46" ry="16" fill="var(--mango)"/>
+  </g>
+
+  <!-- 3: CV — paper with photo and lines -->
+  <g stroke="var(--ink)" stroke-width="6">
+    <rect x="710" y="360" width="180" height="250" rx="8" fill="#ffffff"/>
+    <rect x="730" y="385" width="60" height="70" fill="var(--tea-light)"/>
+  </g>
+  <g fill="var(--paper-dark)">
+    <rect x="805" y="390" width="65" height="14" rx="7"/><rect x="805" y="420" width="50" height="14" rx="7"/>
+    <rect x="730" y="480" width="140" height="14" rx="7"/><rect x="730" y="510" width="120" height="14" rx="7"/>
+    <rect x="730" y="540" width="140" height="14" rx="7"/><rect x="730" y="570" width="90" height="14" rx="7"/>
+  </g>
+  <circle cx="860" cy="680" r="44" fill="var(--paper)" stroke="var(--ink)" stroke-width="6"/>
+  <path d="M842 680 l 14 14 l 22 -26" fill="none" stroke="var(--teal)" stroke-width="9"/>
+
+  <!-- 4: a ride — map pin and route -->
+  <path d="M1030 720 C 1060 600, 1180 640, 1200 500" fill="none" stroke="var(--teal)" stroke-width="10" stroke-dasharray="20 14"/>
+  <circle cx="1030" cy="720" r="18" fill="var(--teal)" stroke="var(--ink)" stroke-width="5"/>
+  <path d="M1200 500 c -40 -50 -48 -76 -48 -100 a 48 48 0 0 1 96 0 c 0 24 -8 50 -48 100 z" fill="var(--red)" stroke="var(--ink)" stroke-width="6"/>
+  <circle cx="1200" cy="400" r="16" fill="#fffaf2"/>
+  <g stroke="var(--ink)" stroke-width="6" fill="none">
+    <circle cx="1040" cy="560" r="26" fill="var(--paper)"/><circle cx="1120" cy="560" r="26" fill="var(--paper)"/>
+    <path d="M1040 560 L1070 520 H1100 L1120 560 M1070 520 L1062 500 H1085"/>
+  </g>
+
+  <!-- 5: a phone feed -->
+  <rect x="1350" y="340" width="160" height="320" rx="24" fill="var(--ink)"/>
+  <rect x="1362" y="362" width="136" height="276" rx="12" fill="#fffaf2"/>
+  <rect x="1374" y="376" width="112" height="70" rx="8" fill="var(--teal)" opacity="0.8"/>
+  <rect x="1374" y="456" width="112" height="70" rx="8" fill="var(--mango)" opacity="0.8"/>
+  <rect x="1374" y="536" width="112" height="70" rx="8" fill="var(--red)" opacity="0.7"/>
+  <path d="M1430 690 V760 M1405 735 L1430 760 L1455 735" fill="none" stroke="var(--soft)" stroke-width="7"/>
+</svg>

@@ -1,0 +1,44 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="art.css">
+<style>body { width: 1600px; height: 900px; }</style>
+<!-- অধ্যায় ৬: a picture is a grid of pixels, and each pixel is three numbers. The zoomed pixel is the skin colour (227, 185, 138). -->
+<svg width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg" font-size="44">
+  <rect width="1600" height="900" fill="var(--paper)"/>
+  <g id="grid" stroke="var(--paper)" stroke-width="2"></g>
+  <rect x="80" y="210" width="400" height="400" fill="none" stroke="var(--ink)" stroke-width="5"/>
+  <!-- selected pixel: row 5, col 3 -->
+  <rect x="200" y="410" width="40" height="40" fill="none" stroke="var(--ink)" stroke-width="6"/>
+  <g stroke="var(--soft)" stroke-width="3" stroke-dasharray="10 8">
+    <path d="M240 410 L640 260 M240 450 L640 560"/>
+  </g>
+  <rect x="640" y="260" width="300" height="300" fill="#e3b98a" stroke="var(--ink)" stroke-width="6"/>
+
+  <g font-weight="700">
+    <text x="1000" y="330" fill="#c0392b">লাল</text>
+    <text x="1000" y="430" fill="#3d8b3d">সবুজ</text>
+    <text x="1000" y="530" fill="#3b6db3">নীল</text>
+  </g>
+  <g stroke="var(--ink)" stroke-width="4">
+    <rect x="1260" y="296" width="267" height="44" rx="8" fill="#c0392b"/>
+    <rect x="1260" y="396" width="218" height="44" rx="8" fill="#3d8b3d"/>
+    <rect x="1260" y="496" width="162" height="44" rx="8" fill="#3b6db3"/>
+  </g>
+  <g font-weight="700" text-anchor="end">
+    <text x="1230" y="333">২২৭</text>
+    <text x="1230" y="433">১৮৫</text>
+    <text x="1230" y="533">১৩৮</text>
+  </g>
+
+  <text x="800" y="760" text-anchor="middle" fill="var(--soft)">প্রতিটা পিক্সেল তিনটা সংখ্যা — প্রতিটা ০ থেকে ২৫৫</text>
+</svg>
+<script>
+  const map = ['BBBHHHHBBB','BBHHHHHHBB','BHSSSSSSHB','BSSSSSSSSB','BSSESSESSB','BSSSSSSSSB','BSSSSSSSSB','BSSMMMMSSB','BBSSSSSSBB','BBBSSSSBBB'];
+  const col = { B: 'var(--teal)', H: 'var(--ink)', S: '#e3b98a', E: 'var(--ink)', M: 'var(--red)' };
+  const g = document.getElementById('grid');
+  map.forEach((row, r) => [...row].forEach((ch, c) => {
+    const e = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+    e.setAttribute('x', 80 + c * 40); e.setAttribute('y', 210 + r * 40);
+    e.setAttribute('width', 40); e.setAttribute('height', 40); e.setAttribute('fill', col[ch]); g.append(e);
+  }));
+</script>

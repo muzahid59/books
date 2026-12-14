@@ -1,0 +1,49 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="art.css">
+<style>body { width: 1600px; height: 1000px; }</style>
+<!-- অধ্যায় ৪ opener: hide-and-seek with boxes and a ramp. Blue team hides behind boxes, red seeker climbs the ramp. No text. -->
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" xmlns="http://www.w3.org/2000/svg" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <symbol id="bot" viewBox="-60 -70 120 140">
+      <ellipse cx="0" cy="62" rx="44" ry="8" fill="var(--ink)" opacity="0.15"/>
+      <rect x="-44" y="-56" width="88" height="112" rx="44" fill="currentColor" stroke="var(--ink)" stroke-width="6"/>
+      <circle cx="-14" cy="-18" r="9" fill="#fffaf2" stroke="var(--ink)" stroke-width="4"/>
+      <circle cx="16" cy="-18" r="9" fill="#fffaf2" stroke="var(--ink)" stroke-width="4"/>
+      <circle cx="-11" cy="-18" r="4" fill="var(--ink)"/><circle cx="19" cy="-18" r="4" fill="var(--ink)"/>
+    </symbol>
+  </defs>
+  <rect width="1600" height="1000" fill="var(--paper)"/>
+  <!-- floor in perspective -->
+  <path d="M0 520 H1600 V1000 H0 Z" fill="var(--paper-dark)"/>
+  <g stroke="var(--ink)" stroke-width="3" opacity="0.15">
+    <path d="M0 640 H1600 M0 780 H1600 M0 930 H1600 M300 520 L100 1000 M650 520 L560 1000 M1000 520 L1060 1000 M1320 520 L1520 1000"/>
+  </g>
+  <!-- back wall line -->
+  <path d="M0 520 H1600" stroke="var(--ink)" stroke-width="6"/>
+
+  <!-- fort of boxes; two hiders behind -->
+  <use href="#bot" x="1070" y="300" width="150" height="175" color="var(--teal)"/>
+  <use href="#bot" x="1220" y="320" width="150" height="175" color="var(--teal)"/>
+  <g stroke="var(--ink)" stroke-width="6">
+    <rect x="980" y="440" width="170" height="170" fill="var(--tea-light)"/>
+    <rect x="1150" y="440" width="170" height="170" fill="#f0d7b6"/>
+    <rect x="1320" y="440" width="170" height="170" fill="var(--tea-light)"/>
+    <path d="M980 440 L1020 400 H1530 L1490 440 M1490 610 L1530 570 V400" fill="var(--paper-dark)"/>
+  </g>
+  <g stroke="var(--ink)" stroke-width="4" opacity="0.4">
+    <path d="M995 455 L1135 595 M1165 455 L1305 595 M1335 455 L1475 595"/>
+  </g>
+
+  <!-- ramp and the seeker on it -->
+  <path d="M420 820 L880 820 L880 590 Z" fill="var(--mango)" stroke="var(--ink)" stroke-width="6"/>
+  <path d="M880 590 L920 560 V790 L880 820" fill="#c88e2c" stroke="var(--ink)" stroke-width="6"/>
+  <use href="#bot" x="600" y="520" width="170" height="198" color="var(--red)" transform="rotate(-20 685 619)"/>
+
+  <!-- second seeker counting, eyes covered -->
+  <use href="#bot" x="140" y="560" width="170" height="198" color="var(--red)"/>
+  <rect x="173" y="602" width="104" height="28" rx="14" fill="var(--red)" stroke="var(--ink)" stroke-width="5"/>
+
+  <!-- a lone box -->
+  <rect x="380" y="560" width="130" height="130" fill="#f0d7b6" stroke="var(--ink)" stroke-width="6"/>
+</svg>

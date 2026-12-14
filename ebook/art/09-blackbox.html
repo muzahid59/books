@@ -1,0 +1,47 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="art.css">
+<style>body { width: 1600px; height: 900px; }</style>
+<!-- অধ্যায় ৯: the black box — data goes in, a verdict comes out, the middle is dark -->
+<svg width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg" font-size="42">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="32" markerHeight="32" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--ink)"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="900" fill="var(--paper)"/>
+
+  <text x="230" y="150" text-anchor="middle" font-weight="700" fill="var(--teal)">ঢুকল ডেটা</text>
+  <g stroke="var(--ink)" stroke-width="5" fill="#fffaf2">
+    <rect x="80" y="200" width="300" height="110" rx="18"/>
+    <rect x="80" y="350" width="300" height="110" rx="18"/>
+    <rect x="80" y="500" width="300" height="110" rx="18"/>
+  </g>
+  <g fill="var(--paper-dark)">
+    <rect x="105" y="230" width="140" height="18" rx="9"/><rect x="105" y="265" width="100" height="18" rx="9"/>
+    <rect x="105" y="380" width="160" height="18" rx="9"/><rect x="105" y="415" width="90" height="18" rx="9"/>
+    <rect x="105" y="530" width="120" height="18" rx="9"/><rect x="105" y="565" width="150" height="18" rx="9"/>
+  </g>
+  <g font-weight="700" text-anchor="end">
+    <text x="355" y="272">৭৮</text><text x="355" y="422">৯২</text><text x="355" y="572">৬৫</text>
+  </g>
+
+  <g stroke="var(--ink)" stroke-width="6" fill="none" marker-end="url(#arr)">
+    <path d="M388 255 C 450 255, 470 340, 540 370"/>
+    <path d="M388 405 H540"/>
+    <path d="M388 555 C 450 555, 470 470, 540 440"/>
+  </g>
+
+  <!-- the box -->
+  <path d="M560 250 L1000 250 L1060 200 L620 200 Z" fill="#45434f" stroke="var(--ink)" stroke-width="6"/>
+  <path d="M1000 250 L1060 200 V520 L1000 570 Z" fill="#1d1c23" stroke="var(--ink)" stroke-width="6"/>
+  <rect x="560" y="250" width="440" height="320" fill="var(--ink)" stroke="var(--ink)" stroke-width="6"/>
+  <text x="780" y="470" text-anchor="middle" font-weight="700" font-size="190" fill="var(--paper)">?</text>
+
+  <path d="M1068 405 H1180" stroke="var(--ink)" stroke-width="6" marker-end="url(#arr)"/>
+  <text x="1370" y="300" text-anchor="middle" font-weight="700" fill="var(--red)">বেরোল রায়</text>
+  <rect x="1200" y="345" width="340" height="120" rx="60" fill="var(--red)" stroke="var(--ink)" stroke-width="5"/>
+  <text x="1370" y="422" text-anchor="middle" font-weight="700" font-size="52" fill="#ffffff">গ্রেড: B</text>
+
+  <text x="780" y="680" text-anchor="middle" fill="var(--soft)">মাঝখানটা অন্ধকার — 'কেন' জিজ্ঞেস করলে সোজা উত্তর নেই</text>
+</svg>

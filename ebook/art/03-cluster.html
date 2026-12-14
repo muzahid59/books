@@ -1,0 +1,47 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="art.css">
+<style>body { width: 1600px; height: 900px; }</style>
+<!-- অধ্যায় ৩: clustering (who moves together) vs anomaly detection (who is unlike the rest). Dots are placed by a seeded random, so the picture is the same every render. -->
+<svg id="s" width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg" font-size="40">
+  <rect width="1600" height="900" fill="var(--paper)"/>
+  <g fill="#fffaf2" stroke="var(--ink)" stroke-width="5">
+    <rect x="40" y="150" width="740" height="620" rx="26"/>
+    <rect x="820" y="150" width="740" height="620" rx="26"/>
+  </g>
+  <g text-anchor="middle" font-weight="700" font-size="48">
+    <text x="410" y="90">ক্লাস্টারিং</text>
+    <text x="1190" y="90">অ্যানোমালি ডিটেকশন</text>
+  </g>
+  <g text-anchor="middle" fill="var(--soft)">
+    <text x="410" y="830">'কারা কারা একই রকম?'</text>
+    <text x="1190" y="830">'কে বাকিদের মতো নয়?'</text>
+  </g>
+  <g id="dots"></g>
+
+  <!-- clustering: the like-buying group -->
+  <circle cx="560" cy="330" r="105" fill="none" stroke="var(--red)" stroke-width="5" stroke-dasharray="16 12"/>
+  <text x="560" y="490" text-anchor="middle" fill="var(--red)" font-weight="700">একই পেজ, একই মিনিট</text>
+  <text x="250" y="720" text-anchor="middle" fill="var(--soft)">বাকিরা ছড়ানো-ছিটানো</text>
+
+  <!-- anomaly: your usual logins vs the new phone -->
+  <ellipse cx="1080" cy="520" rx="200" ry="150" fill="var(--teal)" opacity="0.12"/>
+  <text x="1080" y="720" text-anchor="middle" fill="var(--teal)" font-weight="700">তোমার চেনা অভ্যাস</text>
+  <circle cx="1440" cy="250" r="22" fill="var(--mango)" stroke="var(--ink)" stroke-width="5"/>
+  <circle cx="1440" cy="250" r="48" fill="none" stroke="var(--mango)" stroke-width="5" stroke-dasharray="12 10"/>
+  <text x="1440" y="345" text-anchor="middle" font-weight="700">নতুন ফোন</text>
+</svg>
+<script>
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const g = document.getElementById('dots'), ns = 'http://www.w3.org/2000/svg';
+  const dot = (x, y, fill, r = 14) => { const c = document.createElementNS(ns, 'circle');
+    c.setAttribute('cx', x); c.setAttribute('cy', y); c.setAttribute('r', r);
+    c.setAttribute('fill', fill); c.setAttribute('stroke', 'var(--ink)'); c.setAttribute('stroke-width', 4); g.append(c); };
+  // left: scattered real users, avoiding the cluster and the label
+  for (let i = 0; i < 26; i++) { const x = 90 + rnd() * 640, y = 200 + rnd() * 470;
+    if (Math.hypot(x - 560, y - 330) < 150 || (y > 450 && y < 510 && x > 360)) continue; dot(x, y, 'var(--tea-light)'); }
+  // left: the tight group
+  for (let i = 0; i < 14; i++) { const a = rnd() * 6.283, d = Math.sqrt(rnd()) * 70; dot(560 + Math.cos(a) * d, 330 + Math.sin(a) * d, 'var(--red)', 12); }
+  // right: your usual logins
+  for (let i = 0; i < 30; i++) { const a = rnd() * 6.283, d = Math.sqrt(rnd()); dot(1080 + Math.cos(a) * d * 170, 520 + Math.sin(a) * d * 120, 'var(--teal)', 12); }
+</script>

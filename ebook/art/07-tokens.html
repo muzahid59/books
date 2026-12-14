@@ -1,0 +1,38 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="art.css">
+<style>body { width: 1600px; height: 900px; }</style>
+<!-- অধ্যায় ৭: 'mother' is 1 token, 'মা' is 3 (cl100k, ChatGPT 2023). The ম splits into two byte-pieces. -->
+<svg width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg" font-size="40">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="30" markerHeight="30" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--ink)"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="900" fill="var(--paper)"/>
+  <text x="800" y="100" text-anchor="middle" font-weight="700" fill="var(--soft)">২০২৩ সালের ChatGPT লেখাটা যেভাবে টুকরো করত</text>
+
+  <!-- row 1 -->
+  <text x="270" y="300" text-anchor="middle" font-weight="700" font-size="76">mother</text>
+  <path d="M440 280 H560" stroke="var(--ink)" stroke-width="6" marker-end="url(#arr)"/>
+  <rect x="590" y="215" width="200" height="120" rx="20" fill="var(--teal)" stroke="var(--ink)" stroke-width="5"/>
+  <text x="690" y="292" text-anchor="middle" font-weight="700" fill="#ffffff">mother</text>
+  <text x="1420" y="300" text-anchor="middle" font-weight="700" font-size="56" fill="var(--teal)">১ টুকরো</text>
+
+  <!-- row 2 -->
+  <text x="270" y="540" text-anchor="middle" font-weight="700" font-size="90">মা</text>
+  <path d="M440 520 H560" stroke="var(--ink)" stroke-width="6" marker-end="url(#arr)"/>
+  <g stroke="var(--ink)" stroke-width="5">
+    <rect x="590" y="455" width="200" height="120" rx="20" fill="var(--red)"/>
+    <rect x="810" y="455" width="200" height="120" rx="20" fill="var(--red)"/>
+    <rect x="1030" y="455" width="200" height="120" rx="20" fill="var(--red)"/>
+  </g>
+  <g text-anchor="middle" font-weight="700" fill="#ffffff" font-size="34">
+    <text x="690" y="508">ম-এর</text><text x="690" y="550">প্রথম ভাগ</text>
+    <text x="910" y="508">ম-এর</text><text x="910" y="550">শেষ ভাগ</text>
+    <text x="1130" y="532" font-size="56">া</text>
+  </g>
+  <text x="1420" y="540" text-anchor="middle" font-weight="700" font-size="56" fill="var(--red)">৩ টুকরো</text>
+
+  <text x="800" y="740" text-anchor="middle" fill="var(--soft)">২০২৪-এর GPT-4o-তে 'মা' = ম + া, ২ টুকরো</text>
+</svg>
