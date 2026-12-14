@@ -18,7 +18,7 @@
 | Chapter 12 — ডেটা গোপনীয়তা (NEW) | DONE (~1,690 words; reviewed by beta-reader, line-editor, fact-checker) |
 | Chapter 13 — শব্দকোষ / Glossary (NEW) | DONE (45 terms, each pointing to its chapter) |
 | Reference list (NEW, `13_সূত্র.md`) | DONE (163 sources grouped by chapter, from a fact-check pass over every chapter) |
-| Images | DONE (one opener per chapter + 11 diagrams; sources in `ebook/art/`, PNGs in `chapters-md/images/`) |
+| Images | DONE (one opener per chapter + 11 diagrams; sources in `bn/ebook/art/`, PNGs in `bn/chapters/images/`) |
 | Final pass — transitions, navigation, EPUB | DONE (transitions and site navigation done; the .docx merge was dropped — the ebook is built as EPUB by `tools/build-epub.sh`) |
 
 ---
@@ -39,7 +39,7 @@ Revise the Bengali AI book implementing 10 beta reader recommendations. All edit
 
 **Format: Markdown** (switched from docx XML for speed and reliability)
 
-- Working files: `chapters-md/NN_name.md`
+- Working files: `bn/chapters/NN_name.md`
 - Edit markdown directly, git diff serves as change tracking
 - Final conversion back to .docx happens after all content is approved
 
@@ -60,7 +60,7 @@ The files have since been renumbered so that **file number = book number** (`00_
 
 ## New chapters (12, 13)
 
-Created directly as markdown in `chapters-md/`. Converted to .docx in the final pass.
+Created directly as markdown in `bn/chapters/`. Converted to .docx in the final pass.
 
 ---
 

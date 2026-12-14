@@ -1,6 +1,6 @@
 # স্টাইল গাইড — এআই কীভাবে সিদ্ধান্ত নেয়
 
-Read this before writing or editing any chapter. Tuning fork for the voice: the opening of `chapters-md/00_ভূমিকা.md` ("টং দোকানের বেঞ্চে তুমি বসার আগেই...") for rhythm and তুমি; "এমন যন্ত্র-মামা তোমার পকেটেই আছে" for the cousin's playful register.
+Read this before writing or editing any chapter. Tuning fork for the voice: the opening of `bn/chapters/00_ভূমিকা.md` ("টং দোকানের বেঞ্চে তুমি বসার আগেই...") for rhythm and তুমি; "এমন যন্ত্র-মামা তোমার পকেটেই আছে" for the cousin's playful register.
 
 ## Voice
 
@@ -64,4 +64,4 @@ Pick one and keep it: লাখ (not লক্ষ), সাথে (not সঙ্�
 
 ## Checks
 
-`tools/check.sh <file>` runs Vale (style rules in `styles/Bangla/`) and Hunspell (bn_BD spelling). It also runs automatically after every edit to `chapters-md/`. Hunspell misses some errors (e.g. চেনছে) and flags some correct forms (e.g. আছ) — treat it as a hint.
+`tools/check.sh <file>` runs Vale (style rules in `styles/Bangla/`) and Hunspell (bn_BD spelling). It also runs automatically after every edit to `bn/chapters/`. Hunspell misses some errors (e.g. চেনছে) and flags some correct forms (e.g. আছ) — treat it as a hint.

@@ -1,10 +1,10 @@
 [book]
 title = "এআই কীভাবে সিদ্ধান্ত নেয়"
 language = "bn"
-src = "chapters-md"
+src = "chapters"
 
 [build]
-build-dir = "book/how-ai-makes-decisions"
+build-dir = "../book/how-ai-makes-decisions"
 create-missing = false
 
 [output.html]
