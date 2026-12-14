@@ -2,3 +2,4 @@
 skills-lock.json
 .claude/settings.local.json
 book/
+.DS_Store
