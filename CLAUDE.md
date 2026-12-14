@@ -5,37 +5,12 @@ A Bengali-language book explaining AI decision-making concepts to a general audi
 ## Project Structure
 
 - `এআই_কীভাবে_সিদ্ধান্ত_নেয়_Bengali.docx` — Master manuscript (all chapters combined)
-- `chapters/` — Individual chapter `.docx` files (00–11), split from the master for easier editing
-- `split_chapters.py` — Splits master `.docx` into per-chapter files in `chapters/`
-- `merge_chapters.py` — Merges chapter files back into the master document
-
-## Chapter Workflow
-
-Edit individual chapters in `chapters/`, then merge back:
-
-```bash
-# Split master into chapters (overwrites chapters/)
-python split_chapters.py
-
-# Merge chapters back into master (overwrites master .docx)
-python merge_chapters.py
-```
-
-Chapter files are numbered `00_title.docx` through `11_*.docx`. The split script detects chapters by `Heading1` style boundaries. The merge script re-adds a Table of Contents and page numbers.
+- `chapters-md/` — Chapter Markdown files (the working source)
 
 ## Document Format
 
-- All content is `.docx` (Word format), not Markdown
-- Font: **Noto Serif Bengali**
+- Source of truth is Markdown in `chapters-md/`; the master `.docx` is legacy
 - Language: Bengali (বাংলা)
-- Python tooling uses `python-docx` library
-- Chapters are split on `Heading1` style; title page uses `Title` style
-
-## Dependencies
-
-```bash
-pip install python-docx
-```
 
 ## Writing
 

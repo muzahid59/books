@@ -40,7 +40,6 @@ Revise the Bengali AI book implementing 10 beta reader recommendations. All edit
 - Working files: `chapters-md/NN_name.md`
 - Edit markdown directly, git diff serves as change tracking
 - Final conversion back to .docx happens after all content is approved
-- Original .docx files preserved in `chapters/` as reference
 
 ## Markdown Conventions
 
