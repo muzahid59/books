@@ -1,0 +1,12 @@
+extends: substitution
+message: "Plainer: '%s' → '%s'"
+level: warning
+ignorecase: true
+swap:
+  utilize: use
+  in order to: to
+  it is worth noting that: (cut it)
+  delve into: look at
+  leverage: use
+  in today's world: (cut it)
+  a plethora of: many

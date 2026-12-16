@@ -1,0 +1,19 @@
+/* Shared palette and font for every image in the book. Each art page renders at its own fixed size. */
+@font-face { font-family: "NSB"; font-weight: 400; src: url("../fonts/NotoSerifBengali-Regular.ttf"); }
+@font-face { font-family: "NSB"; font-weight: 700; src: url("../fonts/NotoSerifBengali-Bold.ttf"); }
+
+:root {
+  --paper: #f6efe3;
+  --paper-dark: #eadfcb;
+  --ink: #2b2a33;
+  --tea: #b5713c;
+  --tea-light: #e3b98a;
+  --teal: #2a8c82;
+  --mango: #e8a93a;
+  --red: #d2553f;
+  --soft: #8a8478;
+}
+
+html, body { margin: 0; padding: 0; }
+body { background: var(--paper); font-family: "NSB", serif; color: var(--ink); }
+svg { display: block; }
