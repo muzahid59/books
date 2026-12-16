@@ -1,5 +1,4 @@
 AlexNet
-Biscuit
 ChatGPT
 Dartmouth
 GPUs

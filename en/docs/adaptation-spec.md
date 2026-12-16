@@ -37,7 +37,7 @@ Names follow the fact sheet's §11: common names for each generation, chosen so 
 | Grandpa | **Bob** | 70s | A human rule system: "never take the highway after 4" (ch 1). |
 | Aunt | **Michelle** | 50s | The confident relative at Thanksgiving: "AI will take every job" (ch 10). |
 | Cousin | **Jess** | mid-20s, customer support | What AI help actually changed at work (ch 10). |
-| Dog | **Biscuit** | — | The intro's learner (ch 0), the "dog" search in the camera roll (ch 2), a cameo in ch 4. |
+| Dog | **Max** | — | The intro's learner (ch 0), the "dog" search in the camera roll (ch 2), a cameo in ch 4. |
 
 **Surname:** Johnson, the second most common US surname, which signals no particular background. The author can change it.
 
@@ -92,7 +92,7 @@ The Netflix facts above are **new**. The research agents didn't check them, so t
 Each chapter keeps the shape: cold open → example first, then the name → **Think about it** → **In one line** → hook into the next chapter.
 
 ### 00 Introduction (`00_introduction.md`)
-- **Cold open:** every school day, Biscuit is at the door before the school-bus brakes have finished hissing.
+- **Cold open:** every school day, Max is at the door before the school-bus brakes have finished hissing.
   - **Data:** hundreds of hisses followed by Sophia walking in.
   - **Pattern:** "hiss, then my person."
   - **Prediction:** running to the door.
@@ -127,7 +127,7 @@ Each chapter keeps the shape: cold open → example first, then the name → **T
 
 ### 02 Learning from examples (`02_learning_from_examples.md`)
 - **Cold open:** "You've already trained an AI, for free." Google's reCAPTCHA page **used to** say that solving its puzzles helps "digitize text, annotate images, and build machine learning datasets" (quoted from 2014 to 2021). The live page no longer says it, so use the past tense and cite a dated archive snapshot.
-- **Scene:** search "dog" in Sophia's camera roll. Biscuit shows up, plus a fuzzy bath mat.
+- **Scene:** search "dog" in Sophia's camera roll. Max shows up, plus a fuzzy bath mat.
   - A labeled-photo table with hard cases.
   - An invented 1,000-photo train/test split.
 - **MNIST:** handwritten digits from Census staff and high-school students. NIST trained on the staff's neat digits and tested on the students' messier ones. That made the test unfair, so LeCun's team mixed the two. One story covers labels, train/test and data gaps.
@@ -180,7 +180,7 @@ Each chapter keeps the shape: cold open → example first, then the name → **T
 - **Callout:** what if a student were rewarded only for test scores? Campbell 1976 named exactly this. Optionally one line on Wells Fargo 2016.
 - **Dropped:**
   - YouTube REINFORCE (too much YouTube in one chapter).
-  - Biscuit learning to sit (a possible one-line opener).
+  - Max learning to sit (a possible one-line opener).
 
 ### 05 Neural networks (`05_neural_networks.md`)
 - **Scene (thread home):** Friday night. Jen has a gift for picking movies the whole family likes. Her judgement becomes a single invented node with three inputs:
