@@ -137,7 +137,7 @@ Each chapter keeps the shape: cold open → example first, then the name → **T
   - Husky vs wolf, told honestly: the researchers built the bad model on purpose.
 - **Who labels:**
   - ImageNet: "almost 50,000 workers from 167 countries" labeled images (Fei-Fei Li, TED2015).
-  - TIME 2023: Kenyan workers paid $1.32–2 an hour. Add Sama's and OpenAI's responses.
+  - TIME 2023: Kenyan Sama workers labeled violent and abusive text for OpenAI's safety filter. **Pay cut from the draft** (author, Dec 2026): the section is about who labels, not wages. If the $1.32–2/hour figure comes back, add Sama's ($1.46–3.74 after tax) and OpenAI's responses with it.
   - iNaturalist volunteers.
 - **Data gaps:**
   - Shankar 2017: about 45% of ImageNet's located images came from the US.

@@ -4,3 +4,4 @@
 [Introduction](00_introduction.md)
 
 - [Chapter 1 — What Is a Decision?](01_what_is_a_decision.md)
+- [Chapter 2 — Learning from Examples](02_learning_from_examples.md)
