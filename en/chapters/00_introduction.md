@@ -22,13 +22,13 @@ You probably have one in your pocket. Start typing a text, and your keyboard pre
 
 ## The part that isn't cute
 
-There's another side to this. Max decides when to run to the door. Machines that learn the way he does now help decide much bigger things.
+Max decides when to run to the door. Machines that learn the way he does now help decide much bigger things, and some of those decisions are about you.
 
-Take loans. Upstart, an American lending company, says that in 2025, 91% of its loans were "fully automated, with no human intervention by Upstart."
+Apply for a loan with Upstart, an American lending company, and if you get the money, chances are no one at the company ever stepped in. Upstart says that in 2025, 91% of its loans were "fully automated, with no human intervention by Upstart."
 
-Or jobs. In a 2021 Harvard Business School study, 88% of employers agreed that qualified candidates for skilled jobs get "vetted out" of hiring because they don't match the exact criteria in a job description. The study points to the software many companies use to screen résumés.
+Apply for a skilled job, and software may read your résumé before any person does. In a 2021 Harvard Business School study, 88% of employers agreed that qualified candidates for skilled jobs get "vetted out" of hiring because they don't match the exact criteria in a job description. The study points to that résumé-screening software.
 
-Or school. Since late 2023, a computer has given the first score to students' written answers on Texas's state tests, including reading. People check only some of them. In 2024, school districts asked for 2,758 of those reading scores to be checked again. In 2026, they asked for 64,489. A district pays $50 for every recheck that doesn't change the score, so that's a lot of schools betting the computer got it wrong.
+Take a state test in Texas, or have a kid who does, and a computer gives the written answers their first score, including in reading. It has since late 2023, and people check only some of those answers. School districts asked for 2,758 reading scores to be rechecked in 2024, and 64,489 in 2026, even though a district pays $50 for every recheck that doesn't change the score. That's a lot of schools betting against the computer.
 
 When Max gets it wrong, nobody minds. He gets a pat and goes back to the couch. When a machine gets it wrong, someone might lose a loan, a job interview or a grade, and often nobody can tell them why. You can't ask a dog to explain himself. Most of the time, you can't ask the machine either.
 
