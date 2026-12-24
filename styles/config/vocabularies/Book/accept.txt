@@ -1,6 +1,7 @@
 AlexNet
 chatbots?
 ChatGPT
+CopyCatch
 Dartmouth
 ebook
 GPUs
@@ -20,6 +21,7 @@ overfitting
 reCAPTCHA
 Sama
 Sophia
+Spotify
 Tagalog
 tiktoken
 Turing
