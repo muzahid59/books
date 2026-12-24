@@ -6,3 +6,4 @@
 - [Chapter 1 — What Is a Decision?](01_what_is_a_decision.md)
 - [Chapter 2 — Learning from Examples](02_learning_from_examples.md)
 - [Chapter 3 — Finding Patterns on Its Own](03_finding_patterns_on_its_own.md)
+- [Chapter 4 — Learning by Trial and Error](04_learning_by_trial_and_error.md)

@@ -20,11 +20,13 @@ Netflix
 overfitting
 reCAPTCHA
 Sama
+Sedol
 Sophia
 Spotify
 Tagalog
 tiktoken
 Turing
+Turismo
 Upstart
 Weckert
 YouTube
