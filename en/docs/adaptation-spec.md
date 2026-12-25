@@ -237,18 +237,19 @@ Each chapter keeps the shape: cold open → example first, then the name → **T
 - **Cold open:** "Happy birthday to ___." Everyone is a next-word predictor.
 - **Scene:** Sophia types "on my" and the keyboard offers "way". That grows into ChatGPT writing token by token. Apple says the iPhone keyboard has used a transformer since iOS 17, so it shares the "T" with GPT.
 - **Tokens:** "Where is the nearest hospital?"
-  - English 6 tokens, Spanish 8, Tagalog 10 (o200k). These counts came from the research run and haven't been independently checked. Re-run tiktoken on the final, native-checked sentences when drafting.
-  - Tagalog is the 3rd most common non-English home language in the US, but only 0.0138% of Common Crawl.
+  - English 6 tokens, Spanish 8, Tagalog 10 (o200k); 6, 11 and 14 in the 2023 list (cl100k). Re-run with tiktoken when drafting (Dec 2026).
+  - Tagalog is the 3rd most common non-English home language in the US, but only 0.0132% of Common Crawl (CC-MAIN-2026-51). Don't give Common Crawl's 44% English share: it reads as a contradiction of ch 1's 93% for GPT-3.
   - A Navajo greeting takes 6 tokens.
   - The newer tokenizer narrowed every gap.
   - Petrov 2023: up to 15× differences.
-  - Re-run the counts, and have native speakers check the translations.
+  - Both translations match published phrase guides. Native speakers still need to check them.
 - **Attention:** fill-in-the-blank (Vaswani 2017).
 - **Three training stages:** pretraining, fine-tuning, RLHF (this delivers on ch 4's promise). InstructGPT: 1.3B preferred over 175B.
 - **Hallucination:**
   - The Chicago Sun-Times' 2025 summer reading list: 10 of the 15 weren't real books by the authors named (cite NPR or Snopes for the count).
-  - Mata v. Avianca (2023): one $5,000 sanction, shared by the two lawyers and their firm.
-  - Thread: the movie that doesn't exist.
+  - Mata v. Avianca (2023): one $5,000 sanction, shared by the two lawyers and their firm. Don't say the lawyer asked ChatGPT about Varghese *before* filing: his accounts conflict (order, findings 45–47).
+  - Thread: the movie that doesn't exist. Search any invented title first; the first draft's turned out to be a real e-book.
+  - Why it bluffs: tests reward guessing over "I don't know" (Kalai et al. 2025).
 - **Context window:** "Lost in the Middle" (2023).
 - **Try it:** ask a chatbot for a list, then check each item.
 
@@ -350,4 +351,4 @@ Each chapter keeps the shape: cold open → example first, then the name → **T
 
 | Ch | Spec | Fact-check | Draft | Reviewed | Approved |
 |---|---|---|---|---|---|
-| 00–11 | approved | done (spec level, Dec 2026) | 00–06 drafted | 04–06: beta, line edit and fact-check done (Dec 2026) | — |
+| 00–11 | approved | done (spec level, Dec 2026) | 00–07 drafted | 04–07: beta, line edit and fact-check done (Dec 2026) | — |

@@ -1,7 +1,9 @@
 AlexNet
+ang
 Arup
 backprop
 [Bb]ackpropagation
+cercano
 chatbots?
 ChatGPT
 CopyCatch
@@ -20,10 +22,15 @@ Kasparov
 labelers?
 Mason
 MNIST
+na
+nana
+Nasaan
 Navajo
 Netflix
+ospital
 overfitting
 Perceptron
+pinakamalapit
 reCAPTCHA
 Rosenblatt
 Sama
@@ -35,6 +42,7 @@ tiktoken
 Turing
 Turismo
 Upstart
+Varghese
 Weckert
 YouTube
 Zeiler

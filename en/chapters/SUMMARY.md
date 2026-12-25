@@ -9,3 +9,4 @@
 - [Chapter 4 — Learning by Trial and Error](04_learning_by_trial_and_error.md)
 - [Chapter 5 — Neural Networks](05_neural_networks.md)
 - [Chapter 6 — How AI Sees](06_how_ai_sees.md)
+- [Chapter 7 — How AI Understands Language](07_how_ai_understands_language.md)
