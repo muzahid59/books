@@ -255,13 +255,13 @@ Each chapter keeps the shape: cold open → example first, then the name → **T
 
 ### 08 AI in the real world (`08_ai_in_the_real_world.md`)
 - **Scene:** one week of the Johnsons. Each stop is a real system:
-  - **Jen's mammogram:** "AI-enhanced reading, $40" (RadNet). 36% opted in, and detection was 43% higher among them: 21% was credited to the AI, 22% to higher-risk women choosing it (RSNA press release, Dec 2024, abstract R5B-SPBR-4). RadNet's latest figure is "above 45%". Evidence: Sweden's MASAI trial (29% more cancers found, no rise in false positives) and the 2026 overdiagnosis caveat.
-  - **Sophia's dental X-ray:** an FDA-cleared cavity detector (Pearl K210365). Adoption figures are unverified, so don't claim it's common.
-  - **Sophia's first job application:** McDonald's "Olivia" chatbot (McHire, used by "over 90% of franchises"). The 123456-password breach becomes a "where did your data go?" aside.
-  - **Jen's credit limit:** Apple Card 2019 and the NYDFS 2021 report. No unlawful discrimination, but "a perceived lack of transparency."
-  - **Groceries:** Instacart price tests. 74% of items had more than one price (193 submissions analyzed), and the largest gap was 23% for the same item; Instacart ended the tests in Dec 2025. Uber surge is one line. Wendy's 2024 backlash is optional.
+  - **Jen's mammogram:** "AI-enhanced reading, $40" (RadNet). 36% opted in, and detection was 43% higher among them: 21% was credited to the AI, 22% to higher-risk women choosing it (RSNA press release, Dec 2024, abstract R5B-SPBR-4). RadNet's latest figure is "above 45%". Evidence: Sweden's MASAI trial (29% more cancers found, no rise in false positives) and the 2026 overdiagnosis caveat. Don't claim fewer cancers between screenings: the 12% drop in the 2026 results wasn't statistically significant.
+  - **Sophia's dental X-ray:** an FDA-cleared cavity detector (Pearl K210365). Adoption figures are unverified, so don't claim it's common. Its clearance says second reader, only after the dentist's own read. **Added in the draft:** a study with a fake AI shows why (Dratsch et al., *Radiology* 2023: 27 radiologists; the most experienced fell from 82% to 46% when the suggestion was wrong, beginners from 80% to 20%). It didn't compare the two orders, so don't say it did.
+  - **Sophia's first job application:** McDonald's "Olivia" chatbot (McHire, used by "over 90% of franchises"). The 123456-password breach becomes a "where did your data go?" aside. The 64 million is the researchers' count, and the personality test isn't used at every restaurant. Workday bought Olivia's maker, Paradox, in Oct 2025.
+  - **Jen's credit limit:** Apple Card 2019 and the NYDFS 2021 report. No unlawful discrimination, but "a perceived lack of transparency." US law makes lenders give reasons for a denial, but usually not for a smaller amount that the customer accepts (Reg B, 12 CFR 1002.2(c)). A partly granted limit *increase* is a gray area, so keep "probably".
+  - **Groceries:** Instacart price tests. 74% of items had more than one price (193 submissions analyzed), and the largest gap was 23% for the same item; Instacart ended the tests in Dec 2025. Volunteers took screenshots, in five separate store tests. Uber surge is one line. Wendy's 2024 backlash was left out.
   - **Feeds:** Facebook weighted emoji reactions 5×, later cut, with "angry" at 0 (Jen). YouTube recommendations (Sophia): about 70% of watch time, per YouTube's product chief in Jan 2018. No newer official figure exists, so date it.
-- **Hiring home:** Amazon's résumé model. Mobley v. Workday in one sentence: "alleged", "pending", and Workday's filing cites 1.1 billion rejected applications. iTutorGroup as the contrast: a hard-coded rule, not learning.
+- **Hiring home:** Amazon's résumé model. Mobley v. Workday in one sentence: "alleged", "pending". Recheck its status before printing (hearing set for March 9, 2027). The 1.1 billion rejected applications in Workday's filing were **cut from the draft**: the figure counts every rejection, including those made by people. iTutorGroup as the contrast: a hard-coded rule, not learning.
 - **Framing fact:** the FDA lists over 1,700 such devices (Dec 2026) and says the list isn't complete. **Author decision:** under a 2026 executive order the FDA renamed it the "Super Intelligence-Enabled Medical Devices" list. Name it neutrally ("the FDA's public list of AI medical devices") and cite the current URL.
 - **Close:** a "who decided, and did they know?" table (draft in `ch06-08.md`).
 
@@ -351,4 +351,4 @@ Each chapter keeps the shape: cold open → example first, then the name → **T
 
 | Ch | Spec | Fact-check | Draft | Reviewed | Approved |
 |---|---|---|---|---|---|
-| 00–11 | approved | done (spec level, Dec 2026) | 00–07 drafted | 04–07: beta, line edit and fact-check done (Dec 2026) | — |
+| 00–11 | approved | done (spec level, Dec 2026) | 00–08 drafted | 04–08: beta, line edit and fact-check done (Dec 2026) | — |
