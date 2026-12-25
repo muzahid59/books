@@ -1,4 +1,6 @@
 AlexNet
+backprop
+[Bb]ackpropagation
 chatbots?
 ChatGPT
 CopyCatch
@@ -18,7 +20,10 @@ MNIST
 Navajo
 Netflix
 overfitting
+Perceptron
 reCAPTCHA
+Rosenblatt
+Rumelhart
 Sama
 Sedol
 Sophia
