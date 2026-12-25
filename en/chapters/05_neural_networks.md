@@ -92,19 +92,30 @@ Left from right. That was the achievement, and in 1958 it was a real one, becaus
 
 It wasn't the last time someone looked at a small success in AI and saw a mind on the way.
 
-The Perceptron had only one layer of nodes that learned, and there are things a single layer just can't do. Suppose the Johnsons like only two kinds of movies: scary ones and musicals. But they tried a scary musical once, and never again. Can our node learn that? If "scary" pushes the total over the bar, and "musical" pushes it over the bar, then a scary musical, with both, gets the highest total of all. You can change the weights all night, and it won't help. A single node only adds, so two good things always add up to something better. It can't say no to an ordinary movie, yes to each of these, and no to both.
+The Perceptron had only one layer of nodes that learned, and there are things a single layer just can't do. Here's one. Suppose the Johnsons like only two kinds of movies: scary ones and musicals. But they tried a scary musical once, and never again. Split "genre" into two simpler clues, *is it scary?* and *is it a musical?*, and the right answers look like this:
 
-The way out is to use more than one node.
+| Movie | Scary? | Musical? | Watch it? |
+|---|---|---|---|
+| An ordinary movie | no | no | **No** |
+| A scary movie | yes | no | **Yes** |
+| A musical | no | yes | **Yes** |
+| A scary musical | yes | yes | **No** |
+
+Can one node learn that? "Scary" has to add enough points to lift a movie over the bar. So does "musical." But then a scary musical collects both sets of points, gets the highest total of all, and sails over the bar too.
+
+What about a minus sign? A weight can be negative, so that a clue takes points away. But then a scary movie would score *lower* than an ordinary one, and the ordinary one is already a no. You can change the weights all night. One node will never get all four right.
+
+The way out is to use more than one.
 
 ## Nodes that feed nodes
 
-Picture a row of nodes, all looking at the same clues, each with its own weights and its own bar. One says yes when Mike is likely to stay awake. Another says yes when Mason won't be bored. A third watches for scary musicals. That's a job one node *can* do: set its bar so high that "scary" alone doesn't reach it, and "musical" alone doesn't either, but the two together do.
+Start with two nodes, both looking at the same two clues. The first has a low bar: it says yes if a movie is scary, or a musical, or both. The second has a high bar: one clue isn't enough, so it says yes only when a movie is both.
 
-None of these nodes makes the final call. They pass their answers on to one last node, which treats those answers as *its* clues and gives each one a weight. And a weight can be negative. A scary movie can still earn points through Mike's node and Mason's. So can a musical. But when the third node says yes, the last node takes a lot of points away. Scary, yes. Musical, yes. Both, no. Problem solved.
+Neither one makes the final call. They pass their answers on to a third node, which treats those answers as *its* clues. A yes from the first node adds points. A yes from the second takes away even more. So a scary movie passes. A musical passes. A scary musical gets the points and then loses them, and it's a no. All four right.
 
 That's a **neural network**: nodes feeding other nodes, in layers. The clues come in at the **input layer**. The answer comes out at the **output layer**. The ones in between are called **hidden layers**, because you don't see them from the outside: clues go in, an answer comes out, and their numbers stay in the middle. (In most real networks, a node doesn't pass on a plain yes or no. It passes on a number that says how strong the yes is.)
 
-[Insert diagram: a small network. Input layer: five clues (trailer, genre, people we trust, scary, musical). Hidden layer: three nodes labeled "Mike stays awake?", "Mason isn't bored?" and "scary AND musical?". Output layer: one node, "Watch it?", with a minus sign on the arrow from "scary AND musical?". Every node in one layer is connected to every node in the next]
+[Insert diagram: a small network. Input layer: two clues, "Scary?" and "Musical?". Hidden layer: two nodes, "Either one?" and "Both?". Output layer: one node, "Watch it?". Every node in one layer is connected to every node in the next. The arrow from "Either one?" to the output has a plus sign, and the arrow from "Both?" has a bigger minus sign]
 
 I gave those hidden nodes tidy jobs so you could follow along. In a real network, nobody hands out the jobs. The hidden nodes start with random weights and end up looking for whatever helps the answer come out right. Sometimes a person can work out what one of them is looking for. Often, like some of the movie sliders in Chapter 3, it doesn't match anything we have a word for.
 
@@ -116,7 +127,7 @@ A basketball coach solves this problem every day. A free throw falls short and t
 
 A neural network learns the same way. It measures how wrong the answer was, then sends that error backward, from the output layer through the hidden layers, working out how much each weight added to the mistake. Then every weight gets its own small correction. The method is called **backpropagation**, or backprop for short: passing the error back.
 
-The idea has more than one inventor, but it caught on after 1986, when David Rumelhart, Geoffrey Hinton and Ronald Williams showed that with backprop, hidden nodes could find useful jobs on their own. That was what the Perceptron had been missing. (Hinton shared the 2024 Nobel Prize in Physics for his work on neural networks.)
+The idea has more than one inventor, but it caught on after a 1986 paper showed that with backprop, hidden nodes could find useful jobs on their own. That was what the Perceptron had been missing: a way to train more than one layer. (One of the paper's authors, Geoffrey Hinton, shared the 2024 Nobel Prize in Physics for his work on neural networks.)
 
 ## What "deep" means
 
@@ -126,7 +137,7 @@ Why do extra layers help? Each one can build on what the last one found. In a ph
 
 The examples came from the internet. The arithmetic came from video games like Mason's. To draw a game, a computer has to do a huge number of small, simple calculations at the same time, so companies built special chips for it, called **GPUs**. A neural network also needs a huge number of small, simple calculations at the same time. You've seen them: multiply, add, repeat.
 
-That's why AlexNet, the program that won the photo contest in Chapter 1, ran on two video-game graphics cards. Training one network kept them busy for five to six days. It had eight layers that learned, and when its makers tried taking out any one of the middle ones, it did worse. Depth mattered.
+That's why AlexNet, from Chapter 1, ran on two video-game graphics cards. It had eight layers that learned, and when its makers tried taking out any one of the middle ones, it did worse. Depth mattered.
 
 ## Counting to 175 billion
 
@@ -146,7 +157,11 @@ If you finished counting GPT-3 today, you must have started before the pyramids 
 
 You may have heard that these networks "work like a brain." The idea did start there. A brain cell, or neuron, collects signals from other neurons, and if enough of them arrive, it fires off a signal of its own. That's why a node is also called an artificial neuron. But the two are only loosely alike. Your brain has about 86 billion neurons, and each one is a living cell, and many are connected to thousands of others. A node is a bit of multiplying and adding. GPT-3 has more parameters than you have neurons, but that doesn't make it a bigger brain. The two numbers aren't counting the same kind of thing.
 
-There's one more difference, and it matters. Ask Jen why she said no to the train, and she'll tell you: great trailer, but nobody she trusts liked it. With our tiny node, you can see the reason in the weights. With 175 billion of them, you can't. No single number says "couch means dog" or "trailers lie." What the network knows is spread across huge numbers of them at once, and even the people who built it can't simply open it up and read the reason. When the decision is a movie, who cares? When it's a loan or a diagnosis, people care a lot. We'll get there in Chapters 8 and 9.
+## Ask it why
+
+Ask Jen why she said no to the train, and she'll tell you: great trailer, but nobody she trusts liked it. With our tiny node, you can see the reason in the weights. With 175 billion of them, you can't. No single number says "couch means dog" or "trailers lie." What the network knows is spread across huge numbers of them at once, and even the people who built it can't simply open it up and read the reason.
+
+When the decision is a movie, who cares? When it's a loan or a diagnosis, people care a lot. We'll get there in Chapters 8 and 9.
 
 **Try it**
 

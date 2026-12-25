@@ -23,7 +23,6 @@ overfitting
 Perceptron
 reCAPTCHA
 Rosenblatt
-Rumelhart
 Sama
 Sedol
 Sophia
