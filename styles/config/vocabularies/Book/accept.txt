@@ -49,3 +49,7 @@ Zeiler
 Zillow
 FDA's
 Uber
+Buolamwini
+Timnit
+Gebru
+Raji

@@ -11,3 +11,4 @@
 - [Chapter 6 — How AI Sees](06_how_ai_sees.md)
 - [Chapter 7 — How AI Understands Language](07_how_ai_understands_language.md)
 - [Chapter 8 — AI in the Real World](08_ai_in_the_real_world.md)
+- [Chapter 9 — Bias, Fairness, and Who Decides](09_bias_and_fairness.md)

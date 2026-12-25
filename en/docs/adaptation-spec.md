@@ -268,27 +268,27 @@ Each chapter keeps the shape: cold open → example first, then the name → **T
 ### 09 Bias, fairness, and who decides (`09_bias_and_fairness.md`)
 - **Opener (optional):** the voice assistant mishearing someone. Koenecke 2020: five companies averaged 35% word errors for Black speakers vs 19% for White speakers. The study measured **race**, not age, so don't attach the numbers to Grandma Linda. Give them as the study's finding, not as a family member's experience.
 - **Running case:** Mason, doing fine with B's, gets flagged **red** by his school's dropout early-warning list. His school's system is generic: such systems are common, and his school's is invented.
-  - The real numbers come from Wisconsin's DEWS (The Markup 2023; Perdomo et al., FAccT 2025). 74% of the students it predicted wouldn't graduate on time did graduate.
-  - The false-alarm rate was 42 points higher for Black students than White students, per the state's own analysis.
+  - The real numbers come from Wisconsin's DEWS (The Markup 2023; Perdomo et al., FAccT 2025). 74% of the students it predicted wouldn't graduate on time did graduate. The source doesn't tie the 74% to the "red" label, so say "warnings", not "red dots".
+  - The false-alarm rate was 42 points higher for Black students than White students, per the state's own analysis. The Markup defines that rate differently from the 13% and 43% in the two-school table, so don't say they measure the same thing.
   - No reliably detectable effect on graduation.
   - **Ending beat:** Wisconsin paused DEWS and pulled it from school dashboards in October 2023 (DPI notice). That's a real answer to "who decides".
   - 52% of US high schools had an early-warning system (2014–15; open the Dept. of Education brief itself).
   - Report the numbers without arguing a cause.
-- **Impossibility result:** an invented two-school table (`ch09-11.md`) where "red" is equally trustworthy in both schools but the false-alarm rates are 13% vs 43% (Kleinberg et al. 2016; Chouldechova 2016, cited for the math only).
-- **Bias through the target:** Obermeyer 2019. The algorithm predicted cost, not illness; changing the target cut the bias 84%.
+- **Impossibility result:** an invented two-school table (`ch09-11.md`) where "red" is equally trustworthy in both schools but the false-alarm rates are 13% vs 43% (Kleinberg et al. 2016; Chouldechova 2016, cited for the math only). Show what breaks when you even them out: either "red" stops meaning the same thing, or Cedar's misses jump to 24 of 30.
+- **Bias through the target:** Obermeyer 2019. The algorithm predicted cost, not illness; predicting health as well as cost cut the bias 84% in a test. Don't say it was rolled out.
 - **Faces:**
   - Gender Shades: 0.8% vs 34.7% error.
-  - The follow-up (Raji & Buolamwini 2019): within 7 months, the named companies' error on darker-skinned women fell by 17.7–30.4 percentage points. Confirm the units in the PDF. Amazon and Kairos, not named, stayed at 31.4% and 22.5%. *Audits work.*
-  - NIST 2019: differences of 10× to 100× across groups.
-- **Language:** GPT-4's MMLU scores. Spanish barely drops (84.0 vs 85.5); languages with less text drop a lot.
+  - The follow-up (Raji & Buolamwini 2019): within 7 months, the named companies' error on darker-skinned women fell by 17.7–30.4 percentage points (units confirmed in the PDF). Don't say nobody had tested the unnamed companies: the ACLU had tested Amazon's in July 2018. Amazon and Kairos, not named, stayed at 31.4% and 22.5%. *Audits work.*
+  - NIST 2019: differences of 10× to 100× across groups. **Left out of the draft.**
+- **Language:** GPT-4's MMLU scores. Spanish barely drops (84.0 vs 85.5); languages with less text drop a lot. **Left out of the draft:** ch 7 covers the language gap.
 - **Black box:**
   - Caruana's asthma model: accurate, so undeployable.
   - The US credit denial letter. Reg B (12 CFR 1002.9) requires a lender either to give specific reasons or to tell you that you can ask for them, and then give them.
   - Apple Card points back to ch 8.
-- **Who decides / who checks:** NYC Local Law 144 bias audits, with weak enforcement (2 complaints in two years). The EU AI Act's rules for high-risk systems in education, hiring and credit apply from Dec 2, 2027 (Regulation (EU) 2026/1744).
+- **Who decides / who checks:** NYC Local Law 144 bias audits, with weak enforcement: across the same 32 companies, the city found 1 problem and state auditors at least 17 possible ones (report 2024-N-6, Dec 2025). The EU AI Act's rules for high-risk systems in education, hiring and credit apply from Dec 2, 2027 (Regulation (EU) 2026/1744). **EU cut from the draft** after the beta read.
 - **No-politics verdicts:**
   - COMPAS (courtroom risk scores): skip it.
-  - The Detroit wrongful arrest: optional, one paragraph, told as a technology error, citing the settlement.
+  - The Detroit wrongful arrest: optional, one paragraph, told as a technology error, citing the settlement. **Left out of the draft.**
   - Workday: one sentence or none.
 
 ### 10 The future and you (`10_the_future_and_you.md`)
@@ -351,4 +351,4 @@ Each chapter keeps the shape: cold open → example first, then the name → **T
 
 | Ch | Spec | Fact-check | Draft | Reviewed | Approved |
 |---|---|---|---|---|---|
-| 00–11 | approved | done (spec level, Dec 2026) | 00–08 drafted | 04–08: beta, line edit and fact-check done (Dec 2026) | — |
+| 00–11 | approved | done (spec level, Dec 2026) | 00–09 drafted | 04–09: beta, line edit and fact-check done (Dec 2026) | — |
