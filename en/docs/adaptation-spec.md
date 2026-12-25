@@ -214,18 +214,19 @@ Each chapter keeps the shape: cold open → example first, then the name → **T
   - Depth is the extra evidence. Apple: Face ID "always requires depth information."
   - Commonness: 87% of teens have an iPhone (Piper Sandler 2025). About 6 in 10 phones sold or in use in the US are iPhones (Counterpoint shipments, web traffic); there's no adult ownership survey.
 - **Sources for 2D face unlock:**
-  - Samsung's US support page (ANS10002519): face recognition is "less secure than Pattern, PIN, Iris, or Fingerprint."
+  - Samsung's US support page (ANS10002519; the ANS00091485 link in the research file is dead): face recognition is "less secure than Pattern, PIN, Iris, or Fingerprint."
   - Which? (UK): 133 of 208 phones opened with a printed photo.
-- **Seeing without learning:** MLB's 2026 strike zone, a written formula based on the batter's height (17 inches wide, 27–53.5% of height). Say "it measures; nobody taught it what a strike is."
+- **Seeing without learning:** MLB's 2026 strike zone, a written formula based on the batter's height (17 inches wide, 27–53.5% of height). Claim only that the strike *decision* is a written rule: whether the ball tracking uses learning is unknown. Kept short, and placed before the phone sections so the paper photo leads straight into deepfakes.
 - **Deepfakes:**
   - The generator vs detector arms race (GANs, Goodfellow 2014).
   - Meta's Deepfake Detection Challenge (2020): the best public-leaderboard model scored 82.6%. On 10,000 new videos no one had seen, the eventual winner managed only 65.2%.
 - **Scams:**
   - MrBeast's $2 iPhone ad (2023), for teens.
   - The Tom Hanks dental ad, for adults.
-  - Arup: about $25M lost after a video call where everyone else was a deepfake. Don't call it "live"; it may have been pre-recorded.
+  - Arup: about $25M lost after a video call where everyone else was a deepfake. Don't call it "live": police believe it was pre-recorded, with no interaction (Hong Kong government reply LCQ9, June 26, 2024). Don't give the employee a gender.
   - Grandma Linda gets a voice-clone "family emergency" call (FTC alert, 2023). The FBI's advice is a family secret word (IC3 PSA, Dec 2024). The FTC's advice is to call back on a number you know.
-- **Thread (home):** Netflix's personalized artwork.
+- **Thread (home):** Netflix's personalized artwork, cut to one paragraph after the beta read. Checked against the 2017 and 2018 TechBlog posts.
+- **Flat cameras:** some 2D phones resist photos (Which? on Pixel 8–10), so don't say a flat picture holds no clue that it's paper.
 - **Points to:** medical imaging (ch 8) and face-recognition bias (ch 9).
 - **Dropped:**
   - Self-checkout cameras (a possible aside).
@@ -349,4 +350,4 @@ Each chapter keeps the shape: cold open → example first, then the name → **T
 
 | Ch | Spec | Fact-check | Draft | Reviewed | Approved |
 |---|---|---|---|---|---|
-| 00–11 | approved | done (spec level, Dec 2026) | 00–05 drafted | 04–05: beta, line edit and fact-check done (Dec 2026) | — |
+| 00–11 | approved | done (spec level, Dec 2026) | 00–06 drafted | 04–06: beta, line edit and fact-check done (Dec 2026) | — |

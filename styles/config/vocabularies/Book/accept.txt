@@ -1,11 +1,14 @@
 AlexNet
+Arup
 backprop
 [Bb]ackpropagation
 chatbots?
 ChatGPT
 CopyCatch
 Dartmouth
+[Dd]eepfakes?
 ebook
+Goodfellow
 GPUs
 ImageNet
 iNaturalist
@@ -34,4 +37,5 @@ Turismo
 Upstart
 Weckert
 YouTube
+Zeiler
 Zillow

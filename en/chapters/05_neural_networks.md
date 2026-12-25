@@ -171,4 +171,4 @@ When the decision is a movie, who cares? When it's a loan or a diagnosis, people
 
 A neural network is layers of small calculations, and it learns by tracing each mistake backward and correcting its numbers a little at a time.
 
-So far, we've handed our network neat scores from 0 to 10. The world doesn't come that way. Mason has just printed out Sophia's yearbook photo, and he has a theory. He holds it up in front of her iPhone. Nothing. Then he tries Mike's Android phone, with a picture of Mike, and it opens. Two phones, two flat faces on paper. What did one of them see that the other one didn't?
+So far, we've handed our network neat scores from 0 to 10. The world doesn't come that way. Mason has just printed out Sophia's yearbook photo, and he has a theory. He holds it up in front of her iPhone. Can a piece of paper open a phone? That depends on what a phone sees when it looks at a face.
