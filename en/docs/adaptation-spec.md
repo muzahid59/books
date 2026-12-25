@@ -292,24 +292,26 @@ Each chapter keeps the shape: cold open → example first, then the name → **T
   - Workday: one sentence or none.
 
 ### 10 The future and you (`10_the_future_and_you.md`)
-- **Scene:** Thanksgiving at Grandma Linda's. Aunt Michelle announces, "AI's going to take every job." Sophia tests the claim in three steps over the meal. Cousin Jess, who works in customer support, reports what really changed. Commonness: 86% planned to celebrate (YouGov 2025).
+- **Scene:** Thanksgiving at Grandma Linda's. Aunt Michelle announces, "AI's going to take every job" and tells Sophia not to bother with college. Sophia tests the claim with three questions (what exactly is the claim, what's the evidence, who was measured). Commonness: 86% planned to celebrate (YouGov 2025).
+- **Cast facts set here (invented):** Sophia got the McDonald's job. Jess is Michelle's daughter, 25, and answers chats for a luggage company; nine started with her, and this year two were hired (she doesn't know if AI is why). Linda was a bank teller in 1978. Mike's chatbot-made holiday schedule gives shifts to Dana, who quit.
 - **Evidence:**
-  - Brynjolfsson et al., *QJE* 2025: +15% on average, +30% for newer agents. Use these published figures, not the working paper's 14/34.
-  - BCG jagged frontier (*Organization Science* 2026): inside the frontier, 12.2% more tasks, 25.1% faster, about 30–34% higher quality. Just outside it, "19% less likely" to get the right answer.
-  - Stanford "Canaries": 22–25-year-olds in the most AI-exposed jobs are about 19% behind.
-  - Yale Budget Lab: the broader labor market "has not experienced a discernible disruption" (Oct 2025). Quote it exactly; check the Dec 2026 update before quoting. Two honest studies, both right.
-  - BLS: customer service reps projected −5.0% by 2033.
-  - Autor (*QJE* 2024): about 60% of 2018 work was in job titles *added* since 1940.
-  - The ATM and the bank teller (Bessen 2015): teller jobs didn't fall as ATMs spread, because urban branches grew 43%. Add the honest later decline, with a BLS figure still to find.
-- **Experts disagree:** Grace et al. (JAIR 2025, 2,778 researchers) gave a 50% chance that machines can do every *task* by 2047, but every *occupation* only by 2116. Both questions ask what's possible, not what will actually be adopted. The 69-year gap shows how much the answer depends on how you ask. Hinton (Nobel) vs LeCun (who left Meta in 2025).
+  - Brynjolfsson et al., *QJE* 2025: +15% on average, about +30% for newer agents. 5,172 agents, of whom only 1,636 got the AI, so don't say they all did.
+  - BCG jagged frontier (*Organization Science* 2026): 12.2% more tasks, 25.1% faster, 29.9–33.9% higher scores. The harder brand problem went to a **separate** half of the 758: 84.5% right without AI, 70.6% with it, 60% with AI plus a short lesson. AI answers were rated more convincing than non-AI ones among wrong answers too.
+  - Stanford "Canaries" (Aug 2026): 22–25-year-olds in the most AI-exposed jobs are 19% below where they'd be had those jobs kept pace. It comes from less hiring, not more firing; it isn't a causal claim; it's smaller in national surveys and shrinks with an education control.
+  - Yale Budget Lab: "has not experienced a discernible disruption" is the Oct 2025 report. The Dec 1, 2026 update says "no connection to changes in employment or unemployment".
+  - BLS: customer service reps projected −5% for 2025–35 (replaces the −5.0% by 2033 figure).
+  - Autor (*QJE* 2024): the majority of 2018 *workers* were in job specialties added since 1940 (an estimate).
+  - ATMs (Bessen 2015): 20 tellers per average urban branch in 1988, 13 in 2004; more branches, so teller jobs didn't fall. The later decline: 600,500 in 2008 (BLS, *Monthly Labor Review*, Nov 2009, which projected 638,000 by 2018) to 339,200 in 2025 (BLS Occupational Outlook Handbook). BLS cites branch closures and online banking, among other causes, so don't blame phones alone.
+  - College: BLS Table 5.1, 2025, full-time workers 25 and over: $1,578 a week with a bachelor's, $966 with a high school diploma.
+- **Experts and the wording:** Grace et al. (JAIR 2025, 2,778 researchers) gave a 50% chance that machines can do every *task* by 2047, but every *occupation* only by 2116. Two different groups answered. Hinton vs LeCun and the term AGI were **cut from the draft** after the beta read.
 - **Detectors:**
   - OpenAI's withdrawn classifier caught 26% and falsely flagged 9%.
   - Liang 2023: 61% of non-native essays flagged.
-  - Vanderbilt: a 1% false-positive rate would have meant about 750 students wrongly flagged.
-- **Seven questions** to ask about any AI claim (draft in `ch09-11.md`).
-- **What to learn next,** for teens and adults. The adult version: find your own jagged frontier on three work tasks.
-- **Try it:** do one task with AI and one without, then check both.
-- **Hook** into privacy.
+  - Vanderbilt: a 1% false-positive rate would have meant about 750 papers wrongly flagged. Turnitin's 1% counts papers, not sentences.
+- **Seven questions:** the three from dinner, plus four more in a short list (who gains, compared with what, who pays, has it been predicted before).
+- **What to learn next,** for teens and adults, including a direct answer on college.
+- **Try it:** three small tasks with a chatbot, checked: your own jagged frontier. The "one with AI, one without" comparison was dropped for this.
+- **Hook** into privacy: Jen's weather app knows she's at Linda's.
 
 ### 11 Data privacy (`11_data_privacy.md`)
 - **Scene:** one day of the Johnsons' data trail. Each stop has a real US case:
@@ -351,4 +353,4 @@ Each chapter keeps the shape: cold open → example first, then the name → **T
 
 | Ch | Spec | Fact-check | Draft | Reviewed | Approved |
 |---|---|---|---|---|---|
-| 00–11 | approved | done (spec level, Dec 2026) | 00–09 drafted | 04–09: beta, line edit and fact-check done (Dec 2026) | — |
+| 00–11 | approved | done (spec level, Dec 2026) | 00–10 drafted | 04–10: beta, line edit and fact-check done (Dec 2026) | — |
