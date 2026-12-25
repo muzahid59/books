@@ -175,11 +175,12 @@ Each chapter keeps the shape: cold open → example first, then the name → **T
 - **Deployed RL:**
   - YouTube's 2012 switch from clicks to watch time (also the thread beat).
   - Facebook's send-or-drop push notifications (Gauci et al. 2018).
-- **AlphaGo:** Move 37. Note that it first learned from human games.
+- **AlphaGo:** Move 37. Note that it first learned from human games. Kept short and placed before hide-and-seek (author, Dec 2026). The ChatGPT section refers back to it.
 - **RLHF preview:** the April 2025 GPT-4o update. Several changes weakened its main reward, and a new thumbs-up/down signal "likely" amplified the flattery. Say the signal "helped tip" it, not that it caused it alone. OpenAI rolled the update back within days and called it "the wrong call."
-- **Callout:** what if a student were rewarded only for test scores? Campbell 1976 named exactly this. Optionally one line on Wells Fargo 2016.
+- **Callout:** pick a score that matters at your school or job. What does it make people better at, and what do they stop caring about? This replaced the test-scores student, so it works for adults too (author, Dec 2026). Optionally one line on Wells Fargo 2016.
 - **Dropped:**
   - YouTube REINFORCE (too much YouTube in one chapter).
+  - Campbell 1976 on test scores. **Cut from the draft** (author, Dec 2026): beta readers put it first on their cut lists.
   - Max learning to sit (a possible one-line opener).
 
 ### 05 Neural networks (`05_neural_networks.md`)
