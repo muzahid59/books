@@ -20,7 +20,7 @@ en/                      English edition (full draft, not published), same layou
 tools/                   shared scripts; build/render take the edition as their first argument
 styles/                  Vale rules (Bangla/, English/); .vale.ini maps each edition's chapters to them
 .claude/agents/          editor agents (en-* are for the English edition)
-.github/workflows/       CI: builds and publishes bn/ (en/ not added yet)
+.github/workflows/       CI: builds and publishes bn/ and en/
 book/                    build output (git-ignored)
 ```
 
@@ -45,7 +45,7 @@ book/                    build output (git-ignored)
 - Editor agents: `en-beta-reader`, `en-line-editor`, and the shared `fact-checker`.
 - Build locally with `mdbook build en`, then `tools/build-epub.sh en`. Keep that order: mdBook clears `book/how-ai-makes-decisions-en/`, where the ebook also goes.
 - Art: its own set, not shared with `bn/`. Rules are in the style guide's **Art** section. Each image is a page in `en/ebook/art/` using `art.css` and the shared drawings in `parts.svg` (Max, the door, the bus). Render with `tools/render-art.sh en [name ...]`. `[Insert diagram: …]` still works as a placeholder for a missing image: the website shows "Image coming" and the ebook leaves it out.
-- Still to do: publishing (add both build commands to `.github/workflows/pages.yml`).
+- Website: `pages.yml` builds this edition too, so it goes live at https://muzahid59.github.io/books/how-ai-makes-decisions-en/ on the first push to `main` that includes it. The site's front page still redirects to the Bengali edition.
 
 ## Setup on a new machine
 
