@@ -2,7 +2,7 @@ Chapter 10
 
 # The Future and You
 
-[Insert diagram: a Thanksgiving table seen from above, set for eight. A bowl of mashed potatoes has stopped halfway around. At one end, the bread basket is full. At the other, next to the smallest plate, it's empty]
+![A Thanksgiving table from above, with eight plates. The plate at one end holds seven rolls, and the plates hold fewer and fewer toward the other end. The last and smallest plate has none, and the bread basket next to it holds only a napkin.](images/10-opener.png)
 
 The mashed potatoes have made it as far as Grandpa Bob when Aunt Michelle puts down her fork.
 
@@ -114,7 +114,7 @@ Now the part that stays with me. Other people graded how clear and convincing ea
 
 The researchers call this the **jagged frontier**. The line between what AI does well and what it does badly isn't straight. It zigzags like a coastline. Two tasks that look equally hard can be on opposite sides, and there's no sign to tell you when you've crossed. You saw that in Chapter 7: the same chatbot that can untangle your paragraph can invent a movie, and it sounds just as sure both times.
 
-[Insert diagram: a zigzag line like a coastline. On one side, labeled "AI does this well", are "ideas for a new shoe" and "untangle a paragraph". On the other, labeled "AI gets this wrong", are "a movie nobody has heard of" and "a clue hidden in the interview notes". Two of the labels sit right next to each other, with the line running between them]
+![A zigzag line like a coastline. On one side, “AI does this well”: ideas for a new shoe, untangle a paragraph. On the other, “AI gets this wrong”: a clue in the interview notes, a movie nobody has heard of. “Untangle a paragraph” and the unknown movie sit right next to each other, with the line running between them.](images/10-frontier.png)
 
 So how do you know which side you're on? Mike caught Dana because he knows Dana, and because he looked. It takes both. The consultants knew their business, too, and plenty of them went along with an answer that sounded right.
 

@@ -2,7 +2,7 @@ Chapter 7
 
 # How AI Understands Language
 
-[Insert diagram: a phone with a half-written text message, "on my", and three words waiting above the keyboard: way, own, phone]
+![A phone with a half-written message, “on my,” and three yellow suggestions above the keyboard: way, own, phone.](images/07-opener.png)
 
 You said "you."
 
@@ -60,7 +60,7 @@ Here's something you can check yourself, because OpenAI has a free tool online t
 | ¿Dónde está el hospital más cercano? (Spanish) | 11 | 8 |
 | Nasaan ang pinakamalapit na ospital? (Tagalog) | 14 | 10 |
 
-[Insert diagram: the same question chopped into tokens by the 2024 list. English, six pieces: Where / is / the / nearest / hospital / ?. Tagalog, ten pieces: `Nas` / `aan` / `ang` / `pinakam` / `al` / `apit` / `na` / `osp` / `ital` / ?]
+![The same question cut into tokens by the 2024 list. English, 6 pieces: Where, is, the, nearest, hospital, question mark. Tagalog, 10 pieces: most of the words are cut into two or three, and “ospital” is cut in two.](images/07-tokens.png)
 
 Same question, five words in Tagalog and five in English. But English "hospital" is one piece, and Tagalog "ospital" gets broken in two. Why?
 
@@ -88,7 +88,7 @@ Older programs had trouble with this. The simplest looked back only a word or tw
 
 The way out was to let the model look back. Before predicting the next piece, it goes over all the pieces so far and works out how much each one matters right now. For that last blank, "fridge" and "fit" should count a lot, and "the" hardly at all. This is called **attention**. You can think of it as weights again, but with a difference. Jen's weights stayed the same for every movie. These are worked out fresh for every new sentence.
 
-[Insert diagram: the sentence "The pizza box won't fit in the fridge because the fridge is too ___", with lines from the blank back to earlier words. Thick lines go to "fridge" and "fit", thin ones to "the" and "because"]
+![The sentence “The pizza box won't fit in the fridge because the fridge is too,” followed by a blank. Lines run from the blank back to earlier words: thick ones to “fridge” and “fit,” thin ones to “the” and “because.”](images/07-attention.png)
 
 In 2017, a team of researchers, most of them at Google, built a network around this idea and called it the **transformer**. Their paper had a title you don't forget: "Attention Is All You Need." Now you can read the name ChatGPT. G is for *generative*: it produces text. P is for *pre-trained*: it did a huge amount of reading before anyone gave it a job. And T is for *transformer*. Since 2023, Apple has used a transformer in the iPhone's keyboard, too. So when Sophia taps *way*, the T in ChatGPT is right there under her thumb.
 

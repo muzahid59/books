@@ -352,6 +352,8 @@ Each chapter keeps the shape: cold open → example first, then the name → **T
    - Call the FDA list "the FDA's public list of AI medical devices" and cite the current URL.
    - Cite the NYC DEP Super Flush post for its number only. Don't quote it and don't name the performer.
 
+5. **Art (26 Dec 2026):** an independent set for this edition. Max is the through-line, yellow means "the prediction", and no faces are drawn. See **Art** in the style guide.
+
 ## Status
 
 | Ch | Spec | Fact-check | Draft | Reviewed | Approved |

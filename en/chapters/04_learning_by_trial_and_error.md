@@ -2,7 +2,7 @@ Chapter 4
 
 # Learning by Trial and Error
 
-[Insert diagram: Mason on the living-room floor with a game controller, the TV showing a small character in midair over a pit, a tally of failed tries beside it, and Max asleep on his feet]
+![A TV showing a video game. A small blue character has jumped, missed, and is dropping into a pit, while a red monster waits on the far side. A paper on the wall is covered in tally marks. On the floor, Max is asleep next to the game controller.](images/04-opener.png)
 
 "There's a tutorial, you know," says Sophia.
 
@@ -24,7 +24,7 @@ Mason does the learning and the choosing, so he's the **agent**. The level, with
 
 Put them together and you get a loop. Try an action. See what happens. Do more of what earned a reward and less of what didn't. Go again.
 
-[Insert diagram: a loop with four labels. Agent (Mason) → Action (jump) → Environment (the level) → Reward (points, or a lost heart) → back to Agent]
+![A loop with four stops. Agent: Mason. Action: run, jump, wait. Environment: the level. Reward: points, or a lost heart. Then back to the agent.](images/04-loop.png)
 
 Learning this way is called **reinforcement learning**, because a reward reinforces, or strengthens, whatever earned it. If you've ever taught a dog to sit, you were the one handing out the rewards. Max sits, Max gets a treat, and before long Max is sitting next to the treat drawer all day, just in case.
 
@@ -62,7 +62,7 @@ The researchers thought that was the end. It wasn't.
 5. **Surf.** At about 380 million games, the seekers found a use for a ramp they couldn't move. They dragged a box up next to it, climbed the ramp, and stepped across onto the top of the box. Then, standing up there, they somehow *rode* the box across the floor to the fort, and jumped in. The researchers called it "box surfing."
 6. **Lock everything.** The hiders' last answer was to lock every box they could, not just the ones in their fort. When they managed it in time, there was nothing left to ride, and the seekers couldn't surf.
 
-[Insert diagram: box surfing in three steps. 1: a seeker climbs a locked ramp with a box beside it. 2: the seeker steps onto the top of the box. 3: the seeker rides the box across the floor to the hiders' fort]
+![Box surfing in three steps. 1: a red seeker climbs a locked ramp with a box beside it. 2: the seeker steps across onto the top of the box. 3: the seeker rides the box across the floor to the fort where two blue hiders are.](images/04-surf.png)
 
 Nobody wrote a lesson plan. Each team was the other team's teacher, and whenever one got better, the other had to find something new. The researchers admitted they hadn't known that some of these strategies were possible in the world they had built.
 

@@ -2,7 +2,7 @@ Chapter 2
 
 # Learning from Examples
 
-[Insert diagram: a phone's photo search for "dog" showing a grid of photos of Max, with one fuzzy bath mat among them]
+![A phone's photo search for “dog.” Eight of the nine results are Max: standing, asleep, from behind, blurred in the snow. The one in the middle is a brown, fuzzy bath mat.](images/02-opener.png)
 
 At some point, a website has asked you to prove you're not a robot. *Select all squares with traffic lights.* You tapped the squares, hesitated over one that showed just the edge of a pole, tapped it anyway, and moved on with your day.
 
@@ -57,6 +57,8 @@ Before her learner's permit test, one of Sophia's friends found a practice app w
 Models do this too. A model that memorizes its training data instead of learning the general idea is **overfitting**. On examples it has already seen, it's nearly perfect. Show it something new, and it stumbles.
 
 Picture it with Max. Say every photo of Max that the model saw was taken on the living-room couch, because that's where he always is. The model might learn the wrong lesson: *couch means dog*. It would score perfectly on those photos. Then show it Max in the backyard, and it says "not dog." Show it the empty couch, and it says "dog." It never learned what a dog looks like. It learned a coincidence in the photos.
+
+![What the model learned: couch means dog. Max asleep on the couch: it says “dog,” which is right. Max in the backyard: it says “not dog,” which is wrong. The empty couch: it says “dog,” which is wrong.](images/02-overfit.png)
 
 Researchers at the University of Washington built exactly this kind of trap on purpose. In 2016, they trained a model to tell huskies from wolves, using only 20 photos chosen so that every wolf had snow behind it. The model ignored the animals and learned to look for snow: snow means wolf. The point of the experiment wasn't the model. It was the people. The researchers wanted to know whether humans would notice the cheat. They showed 27 graduate students, all of whom had studied machine learning, how the model did on 10 photos, and 10 of the students trusted it. Then they showed which parts of each photo the model was looking at. After that, only three did.
 

@@ -1,0 +1,22 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="art.css">
+<style>body { width: 1600px; height: 900px; }</style>
+<!-- Chapter 7: attention, from the blank back to earlier words. The weights are made up. The script places the arcs on the words. -->
+<svg width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+<rect width="1600" height="900" fill="var(--paper)"/>
+<g id="arcs" fill="none"></g>
+<text id="s" x="44" y="640" font-size="46"><tspan>The</tspan> <tspan>pizza</tspan> <tspan>box</tspan> <tspan>won’t</tspan> <tspan class="b">fit</tspan> <tspan>in</tspan> <tspan>the</tspan> <tspan>fridge</tspan> <tspan>because</tspan> <tspan>the</tspan> <tspan class="b">fridge</tspan> <tspan>is</tspan> <tspan>too</tspan></text>
+<g id="blank"><rect y="582" width="92" height="82" rx="14" fill="var(--yellow)" class="o"/><text x="46" y="642" font-size="52" class="m b">?</text></g>
+<text x="800" y="780" font-size="42" class="m soft">A thicker line means the word counts more for the blank.</text><text x="800" y="836" font-size="38" class="m soft">(The weights are made up.)</text>
+</svg>
+<script>
+const words = [...document.querySelectorAll("#s tspan")], mid = (w) => { const b = w.getStartPositionOfChar(0).x, e = w.getEndPositionOfChar(w.textContent.length - 1).x; return (b + e) / 2; };
+const x0 = 44 + document.getElementById("s").getComputedTextLength() + 18, end = x0 + 46;
+document.getElementById("blank").setAttribute("transform", `translate(${x0} 0)`);
+// [word index, line width, colour]: because, the, fit, fridge
+for (const [i, w, c] of [[8, 4, "grey"], [9, 4, "grey"], [4, 17, "blue"], [10, 22, "blue"]]) {
+  const a = mid(words[i]), y = 570 - (90 + (end - a) * 0.36) * 1.3;
+  document.getElementById("arcs").innerHTML += `<path d="M${end} 570 C${end} ${y} ${a} ${y} ${a} 580" stroke="var(--${c})" stroke-width="${w}"/>`;
+}
+</script>

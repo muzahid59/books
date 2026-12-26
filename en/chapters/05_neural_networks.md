@@ -2,7 +2,7 @@ Chapter 5
 
 # Neural Networks
 
-[Insert diagram: the Johnsons on the couch on a Friday night, Jen pointing the remote at a TV with three movie posters on it: a heist, a lighthouse, and an exploding train]
+![A TV with three movie posters on it: a heist, a lighthouse in the fog, and an exploding train. The lighthouse has a yellow frame around it. A remote lies on the back of the couch.](images/05-opener.png)
 
 Friday night, 7:50. Three movies are left on the screen, and Mason wants the one with the exploding train.
 
@@ -42,7 +42,7 @@ A number like that is called a **weight**. Multiply each score by its weight, ad
 
 The train has the best trailer of the three, a perfect 10, and still loses. The lighthouse has the worst, and still wins.
 
-[Insert diagram: a single node. Three arrows come in, labeled Trailer 10, Genre 5, People we trust 2, with weights 1, 2 and 3 on the arrows. Inside the circle: 10 + 10 + 6 = 26. An arrow goes out, labeled "Below 30: No"]
+![A single node judging the exploding train. Trailer: 10, times 1, is 10. Genre: 5, times 2, is 10. People we trust: 2, times 3, is 6. The arrows get thicker as the weights go up. The total is 26, below the bar of 30, so the answer is no.](images/05-node.png)
 
 Now move the bar. At 20, the exploding train gets in. At 45, even the lighthouse is out. The bar decides how picky the whole thing is. Engineers get the same effect by adding one more number to every total, called the **bias**. Our bar of 30 is a bias of −30: every movie starts 30 points behind and has to climb back to zero to get a yes. (Bias here has nothing to do with being unfair. That kind of bias gets its own chapter, Chapter 9.)
 
@@ -115,7 +115,7 @@ Neither one makes the final call. They pass their answers on to a third node, wh
 
 That's a **neural network**: nodes feeding other nodes, in layers. The clues come in at the **input layer**. The answer comes out at the **output layer**. The ones in between are called **hidden layers**, because you don't see them from the outside: clues go in, an answer comes out, and their numbers stay in the middle. (In most real networks, a node doesn't pass on a plain yes or no. It passes on a number that says how strong the yes is.)
 
-[Insert diagram: a small network. Input layer: two clues, "Scary?" and "Musical?". Hidden layer: two nodes, "Either one?" and "Both?". Output layer: one node, "Watch it?". Every node in one layer is connected to every node in the next. The arrow from "Either one?" to the output has a plus sign, and the arrow from "Both?" has a bigger minus sign]
+![A small network. Two inputs, “Scary?” and “Musical?”, each connect to two hidden nodes, “Either one?” and “Both?”. Those connect to one output, “Watch it?”. The arrow from “Either one?” has a plus sign. The arrow from “Both?” is thicker and has a minus sign.](images/05-layers.png)
 
 I gave those hidden nodes tidy jobs so you could follow along. In a real network, nobody hands out the jobs. The hidden nodes start with random weights and end up looking for whatever helps the answer come out right. Sometimes a person can work out what one of them is looking for. Often, like some of the movie sliders in Chapter 3, it doesn't match anything we have a word for.
 

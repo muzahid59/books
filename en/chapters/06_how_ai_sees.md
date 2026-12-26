@@ -2,7 +2,7 @@ Chapter 6
 
 # How AI Sees
 
-[Insert diagram: Mason at the kitchen table holding a printed photo of Sophia up to her iPhone, which shows a closed lock, while Mike's Android phone beside him shows an open one]
+![A kitchen table with two phones and two printed photos lying face down. One photo is marked “Sophia (for science),” and the phone beside it shows a closed lock. The other is marked “Dad, at the lake,” and the phone beside it shows an open one.](images/06-opener.png)
 
 "It's for science," says Mason.
 
@@ -26,7 +26,7 @@ You look at the photo from the lake and see Mike squinting into the sun. The pho
 
 A digital photo is made of tiny colored squares called **pixels**. Each one is stored as three numbers: how much red, how much green, how much blue, usually on a scale from 0 to 255. A pixel from Mike's sunburned nose might be 227, 140, 120. A 12-megapixel photo has about 12 million pixels, so to a computer it's a list of about 36 million numbers.
 
-[Insert diagram: a photo of Mike's face divided into small squares. One square is enlarged, with its three numbers beside it: red 227, green 140, blue 120]
+![A close crop of Mike's nose and cheek, divided into small colored squares. One square from his sunburned nose is enlarged, with its three numbers: red 227, green 140, blue 120.](images/06-pixels.png)
 
 You already have a hint about Mason's trick. Point a camera at Mike, and you get a list of numbers. Point it at a good photo of Mike, and you get a very similar list. It doesn't come with a note saying "this one is paper."
 
@@ -51,7 +51,7 @@ On the smooth cheek, the two sides cancel out. Where bright skin meets dark tree
 
 Now slide the same nine weights across the whole photo, one step at a time, left to right and top to bottom. Wherever the total is big, there's an edge with light on the left and dark on the right. A small set of weights that slides over a picture like this is called a **filter**. And because it slides, it can find an edge in the corner just as easily as one in the middle.
 
-[Insert diagram: a 3-by-3 filter sliding across a photo of Mike in front of dark trees. On the cheek, the total is 0. On the outline of the face, the total is 21]
+![A grid of brightness numbers: 8s for Mike's cheek, 1s for the dark trees behind him. A 3-by-3 filter, with plus 1 on the left, 0 in the middle and minus 1 on the right, slides across it. On the cheek the total is 0. Where the cheek meets the trees it's 21.](images/06-filter.png)
 
 One filter finds one kind of thing. Ours would miss the other side of Mike's face, where dark trees meet bright skin, and it takes a second filter, with the plus and minus swapped, to catch that. So a layer has many filters, all sliding over the same picture, each looking for something different.
 
@@ -73,7 +73,7 @@ In 2013, two researchers at New York University, Matthew Zeiler and Rob Fergus, 
 | 4 | Parts of things, like a dog's face or a bird's legs |
 | 5 | Whole objects, like dogs in different poses |
 
-[Insert diagram: the five layers as a staircase. Edges and colors, then corners, then textures, then a dog's face, then a whole dog]
+![Five layers drawn as a staircase. Layer 1: edges and colors. Layer 2: corners. Layer 3: textures. Layer 4: parts, like a dog's face. Layer 5: a whole dog.](images/06-ladder.png)
 
 Edges make corners. Corners make textures and shapes. Shapes make a dog. Each layer only has to build a little on the one before it, and by the fifth, a pile of numbers has turned into something with ears.
 
@@ -109,7 +109,7 @@ Mike's phone uses its ordinary selfie camera, which takes a flat picture. A flat
 
 Sophia's phone gets one more clue. When she looks at it, it shines thousands of dots on her face in infrared light, which people can't see. From the way the dots land, it works out how far away each part of her face is: nose close, eyes a little farther back, ears farther still. That's a map of depth. Do the same with a sheet of paper, and the map is flat: Sophia's nose is exactly as far away as her ears. Apple puts it this way: Face ID "always requires depth information, which isn't found in print or 2D digital photographs."
 
-[Insert diagram: left, a real face covered in dots, with the nose marked "near" and the ears marked "far". Right, the same face on a sheet of paper, with every dot marked "same distance"]
+![Two side views with a phone facing them. On the left, Sophia's head in outline: her nose is closest to the phone, her eye a little farther, her ear farther still. On the right, her printed photo, which from the side is just a straight line: eye, ear and nose are all the same distance away.](images/06-depth.png)
 
 It isn't that iPhones see well and Androids don't. Some Android phones measure depth too. And a few get by with a flat camera, because their makers trained them to tell a real face from a fake one. A flat picture can still hold small hints that it's only paper, if somebody teaches the machine to look for them. Nobody had taught Mike's. Samsung's US support page says it plainly: face recognition is "less secure than Pattern, PIN, Iris, or Fingerprint." Mike never read that page. He uses his fingerprint now.
 

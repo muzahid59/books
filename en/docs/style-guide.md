@@ -57,6 +57,14 @@ Read this before writing or editing any chapter. The content plan (scenes, cast,
 - Every image needs English alt text.
 - `[Insert diagram: description]` is a placeholder until the art exists.
 
+## Art
+
+- **Max carries the book.** He's on the cover, on the first page, and on the last one, where the street is empty.
+- **Yellow means "the prediction"** and nothing else: the bus Max expects, "19 min", the keyboard's three words, the dot in Phoenix. The one exception is Chapter 9's class list, where the text itself names green, yellow and red dots.
+- **No faces.** Show the object the decision appears on: a text, a form, a list, a map. The Johnsons aren't given a particular background, and drawing them would do that.
+- **No invented facts.** Numbers in an image must match the chapter. If the text gives two prices, draw two phones. Label made-up numbers as made up when the text around the image doesn't.
+- Text in diagrams is about 34px or larger on the 1600px canvas, so it can still be read on a phone.
+
 ## Checks
 
 `tools/check.sh en/chapters/<file>` runs Vale (built-in US spelling plus the rules in `styles/English/`). It runs automatically after every edit to `en/chapters/`. Add accepted words, such as names and product terms, to `styles/config/vocabularies/Book/accept.txt`.

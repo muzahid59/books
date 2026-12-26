@@ -2,7 +2,7 @@ Chapter 9
 
 # Bias, Fairness, and Who Decides
 
-[Insert diagram: a class list on a computer screen. Every name has a small colored dot next to it, mostly green, a few yellow. One dot, next to "Mason", is red]
+![A class list for Grade 7 on a computer screen. Every name has a colored dot next to it. Most are green and three are yellow. The one next to Mason is red.](images/09-opener.png)
 
 "Do you know why I asked you to come in?" says Ms. Carter.
 
@@ -86,7 +86,7 @@ Now ask a student who's going to graduate. At Maple, there are 90 of them, and 1
 
 They're both right. They did the math correctly, on the same table.
 
-[Insert diagram: two groups of 100 dots, Maple and Cedar. Students who'll graduate are drawn as filled circles, the others as empty circles, and red rings mark the ones who were flagged. Under each group, two numbers: "red is right: 40%" for both, and "wrongly flagged: 13%" and "wrongly flagged: 43%"]
+![Two groups of 100 dots, Maple and Cedar, with a red ring around every student who got a red dot. At Maple, 8 of 20 red dots are right, which is 40%, and 12 of the 90 students who will graduate are wrongly flagged, which is 13%. At Cedar, 20 of 50 are right, also 40%, but 30 of 70 are wrongly flagged, which is 43%.](images/09-fairness.png)
 
 Can we give both of them what they want? Let's bring Cedar's wrong dots down to 13%, as at Maple. That means only 9 of the 70 Cedar students who'll graduate get a wrong dot, down from 30. There are two ways to get there.
 

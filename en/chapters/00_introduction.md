@@ -1,6 +1,6 @@
 # Introduction
 
-[Insert diagram: Max the dog at the front door, tail wagging, as a school bus stops outside the window]
+![Max the dog sits at the front door with his nose to the glass and his tail wagging. Outside, a yellow school bus has stopped.](images/00-opener.png)
 
 *How AI Makes Decisions*
 

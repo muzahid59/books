@@ -1,19 +1,30 @@
-/* Shared palette and font for every image in the book. Each art page renders at its own fixed size. */
-@font-face { font-family: "NSB"; font-weight: 400; src: url("../fonts/NotoSerifBengali-Regular.ttf"); }
-@font-face { font-family: "NSB"; font-weight: 700; src: url("../fonts/NotoSerifBengali-Bold.ttf"); }
-
+/* Shared palette and type for every image in the English edition. Each art page renders at its own fixed size.
+   Yellow means "the prediction" and nothing else (Chapter 9's class list is the one exception). No faces. */
 :root {
-  --paper: #f6efe3;
-  --paper-dark: #eadfcb;
-  --ink: #2b2a33;
-  --tea: #b5713c;
-  --tea-light: #e3b98a;
-  --teal: #2a8c82;
-  --mango: #e8a93a;
-  --red: #d2553f;
-  --soft: #8a8478;
+  --paper: #faf8f3;
+  --wall: #dbe4e8;
+  --floor: #e9e3d8;
+  --ink: #22283a;
+  --yellow: #ffce2e;
+  --blue: #2f62b5;
+  --blue-light: #d5e1f3;
+  --red: #d8483a;
+  --green: #bbd0b6;
+  --grey: #8790a0;
+  --soft: #5f687a;
+  --wood: #c99b6d;
+  --dog: #9c6c45;
+  --dog-dark: #75492c;
 }
 
 html, body { margin: 0; padding: 0; }
-body { background: var(--paper); font-family: "NSB", serif; color: var(--ink); }
-svg { display: block; }
+body { background: var(--paper); font-family: "Avenir Next", "Avenir", "Helvetica Neue", sans-serif; }
+svg { display: block; stroke-linejoin: round; stroke-linecap: round; }
+text { fill: var(--ink); font-weight: 500; }
+
+.o { stroke: var(--ink); stroke-width: 7; }
+.b { font-weight: 700; }
+.m { text-anchor: middle; }
+.e { text-anchor: end; }
+.soft { fill: var(--soft); }
+.hand { font-family: "Noteworthy", "Bradley Hand", cursive; font-weight: 700; }

@@ -2,7 +2,7 @@ Chapter 1
 
 # What Is a Decision?
 
-[Insert diagram: a car at a suburban intersection in the morning, next to a phone map showing a red stretch of road and a blue route to a school]
+![Seen from above: one blue sneaker, a set of car keys, and a phone. On the phone's map, a blue route to school runs through a red stretch of Elm Street, and “19 min” is highlighted in yellow.](images/01-opener.png)
 
 It's 7:41 on a Tuesday morning. Mike Johnson is standing by the front door with his car keys, and Sophia is hunting for her other shoe. Mike opens Google Maps and taps "School," saved there since her first week of ninth grade. A blue line appears, running straight through a red stretch of Elm Street. Underneath it says: **19 min**.
 
@@ -67,7 +67,7 @@ And on top of that prediction sat two decisions: the machine's blue line, and Mi
 
 One more thing. Patterns don't last forever. Remember spring 2020, when everything shut down? Google reported that traffic around the world dropped by up to 50%. Overnight, "Elm Street is slow on school mornings" stopped being true, because there were no school mornings. So Google changed Maps to trust the most recent two to four weeks of traffic more than the years before. A machine doesn't learn once and stop. When the world changes, it has to learn again.
 
-[Insert diagram: Data → Pattern → Prediction cycle. Data: thousands of phones reporting their speed. Pattern: Elm Street slows on school mornings. Prediction: 19 minutes to school. New data keeps flowing back in.]
+![Data, then pattern, then prediction. Data: thousands of phones report their speed. Pattern: Elm Street slows on school mornings. Prediction: 19 minutes to school. An arrow runs back to the start: new data keeps coming in.](images/01-cycle.png)
 
 Data. Pattern. Prediction.
 

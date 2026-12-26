@@ -2,7 +2,7 @@ Chapter 11
 
 # Data Privacy
 
-[Insert diagram: a plain map seen from above, with one dot on it. A thin line shows where the dot has been: a house, a hospital, a grocery store, a clinic, and, far off at the edge of the map, another house. No names anywhere]
+![A plain map with one blue dot on it, at a house. A dotted line shows where the dot has been: a hospital, a grocery store, a clinic, and another house far off at the edge of the map. There are no names anywhere.](images/11-opener.png)
 
 Here's a dot on a map. It has no name, only a long string of letters and numbers.
 
@@ -122,7 +122,7 @@ And once you've found her, you can see everything else she rated, including what
 
 So "we removed the names" is a weaker promise than it sounds. It was weak for the dot, and it's weak for the movies. And look at what gives people away. It doesn't take a secret, only a few ordinary facts, put side by side.
 
-[Insert diagram: a grid of movie ratings with the names blacked out. Next to it, a note in someone's handwriting lists a few movies and rough dates. A line connects the note to a single row of the grid]
+![A grid of made-up movie ratings with the names blacked out. Beside it, a handwritten note about three movies someone mentioned at lunch: loved the lighthouse, hated the train, called the heist perfect. A line connects the note to the only row that fits.](images/11-ratings.png)
 
 They pick a comedy about a wedding. It's fine. Max sleeps through it.
 
@@ -191,3 +191,5 @@ He has a point. Max has been collecting data on this family for years. He knows 
 That last part is the difference. When Max decides something about you, he does it right in front of you, and you can see when he's wrong. He's never sold any of it. With the machines, you have to ask: what did it learn from, and who can I talk to if it's wrong? You know enough now to ask, and to notice when nobody answers. You don't have to be an engineer. It's enough that the decision is about you.
 
 Outside, brakes hiss at the corner. It's Saturday, so it can't be the bus. Max goes to the door anyway.
+
+![Max at the front door again, his tail wagging. The street outside is empty.](images/11-closing.png)

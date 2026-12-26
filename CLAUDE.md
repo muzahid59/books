@@ -1,6 +1,6 @@
 # Book: এআই কীভাবে সিদ্ধান্ত নেয় (How AI Makes Decisions)
 
-A book explaining how AI makes decisions to a general audience, mainly readers aged 14–18. The Bengali edition is finished and published. The English edition has a full draft but no art, and isn't published yet.
+A book explaining how AI makes decisions to a general audience, mainly readers aged 14–18. The Bengali edition is finished and published. The English edition has a full draft with its own art, and isn't published yet.
 
 ## Project Structure
 
@@ -44,8 +44,8 @@ book/                    build output (git-ignored)
 - `tools/check.sh <file>` runs Vale, including its spelling check. The hook runs it after every edit to `en/chapters/`.
 - Editor agents: `en-beta-reader`, `en-line-editor`, and the shared `fact-checker`.
 - Build locally with `mdbook build en`, then `tools/build-epub.sh en`. Keep that order: mdBook clears `book/how-ai-makes-decisions-en/`, where the ebook also goes.
-- Art: `[Insert diagram: …]` marks each missing image. The website shows "Image coming" there and the ebook leaves it out. Openers have no text, so the Bengali art can be reused. Diagrams need English copies in `en/ebook/art/`.
-- Still to do: the art, an ebook cover, and publishing (add both build commands to `.github/workflows/pages.yml`).
+- Art: its own set, not shared with `bn/`. Rules are in the style guide's **Art** section. Each image is a page in `en/ebook/art/` using `art.css` and the shared drawings in `parts.svg` (Max, the door, the bus). Render with `tools/render-art.sh en [name ...]`. `[Insert diagram: …]` still works as a placeholder for a missing image: the website shows "Image coming" and the ebook leaves it out.
+- Still to do: publishing (add both build commands to `.github/workflows/pages.yml`).
 
 ## Setup on a new machine
 

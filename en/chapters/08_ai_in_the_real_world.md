@@ -2,7 +2,7 @@ Chapter 8
 
 # AI in the Real World
 
-[Insert diagram: a clipboard with a clinic form on it. One line reads "AI-enhanced reading, $40", followed by two empty boxes, Yes and No, with a pen hovering between them]
+![A clinic form on a clipboard. The last line reads “AI-enhanced reading, $40,” with two empty boxes, Yes and No. A pencil points at the gap between them.](images/08-opener.png)
 
 Jen has filled out forms like this one every year since she turned 40. Name, date of birth, insurance, any changes since last time. Then, near the bottom, a new line: *AI-enhanced reading, $40. Yes or no?*
 
@@ -68,7 +68,7 @@ In 2014, a team at Amazon started building a tool to read résumés and rate eac
 
 You can probably guess what they learned. By 2015, Amazon had noticed that the ratings for technical jobs weren't fair to women. The tool marked down résumés that included the word "women's," as in "women's chess club captain." It marked down graduates of two women's colleges. It liked words such as "executed" and "captured," which turned up more often on male engineers' résumés.
 
-[Insert diagram: two nearly identical résumés side by side. One says "chess club captain" and has four stars. The other says "women's chess club captain" and has three. Labeled as an illustration]
+![Two nearly identical résumés, drawn as an illustration. One says “Chess club captain.” The other says “Women's chess club captain,” with the word “Women's” circled in red and a yellow label: marked down.](images/08-resumes.png)
 
 Nobody told it to do that. It was asked to find the pattern in the past, and that was the pattern. Amazon changed the programs so that they ignored those particular words. But a machine that can't use one clue may find another that points the same way, and nobody could promise it wouldn't. The project was shut down by early 2017. Amazon said its recruiters never used it to evaluate candidates. It didn't dispute what Reuters had been told: that they had looked at its suggestions.
 
@@ -108,7 +108,7 @@ Movie night needs popcorn. Jen adds a box to her grocery order. It's $4.29, and 
 
 But is it? In September 2025, a think tank and the magazine *Consumer Reports* asked 437 volunteers to shop on Instacart, the grocery delivery app. In each test, everyone put the same items from the same store in their carts at the same time, and took screenshots of the prices. Not every set was complete enough to use, but in the 193 that were, about three out of four items had more than one price. In Seattle, the same box of Wheat Thins was $3.99 for some people and $4.89 for others.
 
-[Insert diagram: three phones showing the same box of crackers from the same store at the same moment, with three different prices]
+![Two phones showing the same box of crackers from the same store at the same time. One price is $3.99. The other is $4.89.](images/08-prices.png)
 
 What was going on? An experiment. Instacart owned software, sold to stores as AI, that showed different prices to different shoppers and measured what they did. It's a cousin of the trial and error in Chapter 4: try something, see what it earns, try something else. Mason does that with a video game. Here, the thing being poked to see what it does is you.
 

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- Shared drawings. Use as <use href="parts.svg#dog-back" transform="…"/>. Colours come from art.css. -->
+<defs>
+  <!-- Max, sitting, from behind. Origin: middle of his base. -->
+  <g id="dog-back" stroke="var(--ink)" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M70 -30 C150 -10 215 -40 235 -105 C245 -135 215 -145 203 -118 C185 -75 140 -70 80 -85z" fill="var(--dog)"/>
+    <path d="M-52 -262 C-118 -190 -135 -90 -118 -30 Q-110 0 -70 0 H70 Q110 0 118 -30 C135 -90 118 -190 52 -262z" fill="var(--dog)"/>
+    <path d="M-112 -28 C-105 -90 -70 -100 -48 -60 M112 -28 C105 -90 70 -100 48 -60" fill="none"/>
+    <path d="M-68 -330 C-68 -400 68 -400 68 -330 C72 -270 45 -240 0 -240 C-45 -240 -72 -270 -68 -330z" fill="var(--dog)"/>
+    <path d="M-50 -372 C-100 -385 -118 -320 -104 -268 C-96 -245 -74 -258 -66 -300z" fill="var(--dog-dark)"/>
+    <path d="M50 -372 C100 -385 118 -320 104 -268 C96 -245 74 -258 66 -300z" fill="var(--dog-dark)"/>
+    <path d="M-52 -252 Q0 -222 52 -252" fill="none" stroke="var(--blue)" stroke-width="16"/>
+  </g>
+  <g id="wag" fill="none" stroke="var(--grey)" stroke-width="6" stroke-linecap="round"><path d="M262 -150 q22 22 18 56 M292 -165 q28 32 22 78"/></g>
+
+  <!-- Max, standing, facing right. Origin: middle, at the ground. About 260 wide, 210 tall. -->
+  <g id="dog-side" stroke="var(--ink)" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-88 -100 C-130 -118 -138 -160 -122 -186" fill="none" stroke-width="20"/>
+    <path d="M-88 -100 C-130 -118 -138 -160 -122 -186" fill="none" stroke="var(--dog)" stroke-width="8"/>
+    <path d="M-78 -60 V-6 q0 6 6 6 h20 q6 0 6 -6 V-50 M34 -50 V-6 q0 6 6 6 h20 q6 0 6 -6 V-60" fill="var(--dog)"/>
+    <path d="M-60 -125 H50 Q84 -120 84 -80 Q80 -44 40 -44 H-60 Q-98 -46 -98 -84 Q-96 -124 -60 -125z" fill="var(--dog)"/>
+    <path d="M40 -170 C44 -210 108 -212 112 -172 L140 -160 Q150 -140 128 -130 L104 -126 C76 -104 40 -122 40 -170z" fill="var(--dog)"/>
+    <path d="M56 -196 C28 -196 22 -150 32 -122 C46 -112 62 -134 66 -166z" fill="var(--dog-dark)"/>
+    <circle cx="96" cy="-168" r="5" fill="var(--ink)" stroke="none"/><circle cx="138" cy="-154" r="9" fill="var(--ink)" stroke="none"/>
+    <path d="M44 -112 Q62 -100 84 -108" fill="none" stroke="var(--blue)" stroke-width="13"/>
+  </g>
+
+  <!-- Max, asleep, head to the right. Origin: middle, at the ground. About 300 wide, 125 tall. -->
+  <g id="dog-sleep" stroke="var(--ink)" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-140 -40 C-140 -140 50 -150 76 -50 L70 0 H-100 Q-140 0 -140 -40z" fill="var(--dog)"/>
+    <path d="M-60 -4 C-70 -60 -10 -70 14 -30" fill="none"/>
+    <path d="M44 -62 C60 -104 118 -98 124 -56 L152 -36 Q160 -4 128 0 H60 Q28 -14 44 -62z" fill="var(--dog)"/>
+    <path d="M60 -86 C28 -78 26 -30 44 -10 C62 -8 72 -34 74 -62z" fill="var(--dog-dark)"/>
+    <path d="M96 -50 q10 9 21 1" fill="none" stroke-width="5"/><circle cx="150" cy="-30" r="9" fill="var(--ink)" stroke="none"/>
+    <path d="M-136 -26 C-176 -30 -172 6 -140 0 H-90" fill="var(--dog)"/>
+  </g>
+
+  <!-- A couch, front view. Origin: middle, at the ground. 380 wide, 200 tall. Seat is at y = -95. -->
+  <g id="couch" stroke="var(--ink)" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-150 -20 V0 M150 -20 V0"/>
+    <rect x="-155" y="-200" width="310" height="130" rx="26" fill="var(--blue)"/>
+    <rect x="-150" y="-95" width="300" height="75" rx="12" fill="var(--blue)"/><path d="M0 -95 V-20" fill="none"/>
+    <rect x="-190" y="-135" width="56" height="117" rx="24" fill="var(--blue)"/><rect x="134" y="-135" width="56" height="117" rx="24" fill="var(--blue)"/>
+  </g>
+
+  <!-- The Johnsons' front door and window. Floor line is at y = 860; spans x = 118 to 1140. -->
+  <clipPath id="panes"><rect x="150" y="190" width="400" height="390"/><rect x="690" y="110" width="400" height="720"/></clipPath>
+  <g id="street">
+    <rect x="100" y="100" width="1040" height="740" fill="#eef4f6"/><rect x="100" y="470" width="1040" height="70" fill="var(--green)"/>
+    <rect x="100" y="540" width="1040" height="110" fill="#c3c8ce"/><rect x="100" y="650" width="1040" height="200" fill="var(--green)"/>
+  </g>
+  <g id="bus" transform="translate(225 285)" stroke="var(--ink)" stroke-width="7" stroke-linejoin="round">
+    <path d="M130 0 H880 q20 0 20 20 V270 H0 V170 q0 -20 20 -22 L110 140 V20 q0 -20 20 -20z" fill="var(--yellow)"/>
+    <g fill="var(--paper)"><rect x="190" y="45" width="105" height="85" rx="8"/><rect x="325" y="45" width="105" height="85" rx="8"/><rect x="460" y="45" width="105" height="85" rx="8"/><rect x="595" y="45" width="105" height="85" rx="8"/><rect x="730" y="45" width="105" height="85" rx="8"/></g>
+    <path d="M120 165 H900 M120 200 H900" stroke-width="6"/>
+    <circle cx="130" cy="275" r="48" fill="var(--ink)"/><circle cx="740" cy="275" r="48" fill="var(--ink)"/>
+    <circle cx="130" cy="275" r="18" fill="var(--grey)" stroke="none"/><circle cx="740" cy="275" r="18" fill="var(--grey)" stroke="none"/>
+  </g>
+  <g id="frames" fill="none" stroke="var(--ink)" stroke-width="7" stroke-linejoin="round">
+    <g stroke="var(--paper)" stroke-width="36"><rect x="133" y="173" width="434" height="424"/><rect x="665" y="85" width="450" height="752"/></g>
+    <rect x="150" y="190" width="400" height="390"/><rect x="690" y="110" width="400" height="720"/><rect x="118" y="158" width="464" height="454"/>
+    <path d="M640 860 V60 H1140 V860 M350 190 V580"/><circle cx="1115" cy="490" r="13" fill="var(--ink)"/>
+  </g>
+  <g id="door-bus"><g clip-path="url(#panes)"><use href="#street"/><use href="#bus"/></g><use href="#frames"/></g>
+  <g id="door-empty"><g clip-path="url(#panes)"><use href="#street"/></g><use href="#frames"/></g>
+</defs>
+</svg>

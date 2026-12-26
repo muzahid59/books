@@ -2,7 +2,7 @@ Chapter 3
 
 # Finding Patterns on Its Own
 
-[Insert diagram: the back seat of a car on a highway, a phone lighting up in the front cup holder with a text about a $489.99 purchase in Phoenix]
+![From the back seat of a car: two front seats, the road ahead, and a phone in the cup holder. The text on it reads: Did you attempt a $489.99 purchase in Phoenix? Reply YES or NO.](images/03-opener.png)
 
 Three hours into the summer drive to Grandma Linda's, Mike is at the wheel, Jen is asleep in the passenger seat, and Sophia is in the back with Mason, bored enough to watch the cup holder. Jen's phone lights up:
 
@@ -59,7 +59,7 @@ The clever part is what the system didn't need. It didn't have to be shown every
 
 Here's an easy way to keep the two ideas apart. Clustering asks, *"Which of these are alike?"* Anomaly detection asks, *"Which one isn't like the others?"*
 
-[Insert diagram: left, Jen's purchases as dots in three clusters (groceries, gas, streaming); right, the same clusters with one dot far away from all of them, labeled "Phoenix, $489.99"]
+![Jen's purchases as dots. On the left, clustering: three separate clumps for groceries, gas and streaming. On the right, anomaly detection: the same three clumps, and one yellow dot far away from all of them, labeled “Phoenix, $489.99.”](images/03-cluster.png)
 
 You've probably met anomaly detection on your own phone. Sign in to an app on a new laptop, and a message pops up on your phone: *New sign-in. Was this you?* The app knows which devices you usually use, and this one isn't among them.
 
