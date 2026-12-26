@@ -32,3 +32,9 @@
   font-size: 0.9em;
 }
 
+
+/* Fit the wider tables on a phone */
+@media (max-width: 600px) {
+  .content table { font-size: 0.75em; line-height: 1.4; }
+  .content table th, .content table td { padding: 4px 4px; }
+}

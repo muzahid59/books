@@ -1,6 +1,6 @@
 # Book: এআই কীভাবে সিদ্ধান্ত নেয় (How AI Makes Decisions)
 
-A book explaining how AI makes decisions to a general audience, mainly readers aged 14–18. The Bengali edition is finished and published. An English edition is planned but not started.
+A book explaining how AI makes decisions to a general audience, mainly readers aged 14–18. The Bengali edition is finished and published. The English edition has a full draft but no art, and isn't published yet.
 
 ## Project Structure
 
@@ -16,11 +16,11 @@ bn/                      Bengali edition (finished, published)
   docs/                  style-guide.md, revision-spec.md
   wordlist.txt           accepted words for the Hunspell check
   এআই_…_Bengali.docx     legacy master manuscript, no longer the source
-en/                      English edition (not started)
+en/                      English edition (full draft, not published), same layout as bn/
 tools/                   shared scripts; build/render take the edition as their first argument
-styles/Bangla/           Vale rules; .vale.ini maps bn/chapters/*.md to them
-.claude/agents/          editor agents (written for the Bengali edition)
-.github/workflows/       CI: builds and publishes every edition
+styles/                  Vale rules (Bangla/, English/); .vale.ini maps each edition's chapters to them
+.claude/agents/          editor agents (en-* are for the English edition)
+.github/workflows/       CI: builds and publishes bn/ (en/ not added yet)
 book/                    build output (git-ignored)
 ```
 
@@ -38,19 +38,18 @@ book/                    build output (git-ignored)
 - Images: each one is a hand-drawn HTML/SVG page in `bn/ebook/art/` sharing `art.css`. `tools/render-art.sh bn [name ...]` renders them with headless Chrome to `bn/chapters/images/*.png` (and `cover` to `bn/ebook/cover.jpg`). Every image in a chapter needs alt text in the chapter's language.
 - Sources: `bn/chapters/13_সূত্র.md` (shown as "Reference") lists the source for every real claim, grouped by chapter. Add to it when a chapter gains a real fact.
 
-## Adding the English edition (`en/`)
+## English edition (`en/`)
 
-Not started. When it is:
-
-1. Copy `bn/`'s skeleton (`book.toml`, `chapters/SUMMARY.md`, `ebook/`, `site/`) into `en/` and translate the language-specific parts. That includes `lang`, the title, the "অধ্যায়" pattern in `chapter-label.lua`, the "একটু ভাবো" match in `site/book.js`, and a Latin font in `ebook/fonts/` + `epub.css`.
-2. Openers have no text, so their art files can be reused as they are. Diagrams have Bengali labels and need English copies in `en/ebook/art/`.
-3. Give `en/book.toml` its own `build-dir`, e.g. `../book/how-ai-makes-decisions-en`, outside the Bengali one: mdBook clears its build-dir on every build. Add `./mdbook build en` and `tools/build-epub.sh en` to `.github/workflows/pages.yml`.
-4. Write `en/docs/style-guide.md`. Add an English Vale style and a `[en/chapters/*.md]` section to `.vale.ini`. Make `tools/check.sh` pick the dictionary and word list by edition; today it is Bengali-only.
-5. The agents assume the Bengali edition and reader. Make them edition-aware, or add English ones.
+- Source of truth is the Markdown in `en/chapters/`. **Read `en/docs/style-guide.md` before writing or editing any chapter.** Decisions and chapter status are in `en/docs/adaptation-spec.md`.
+- `tools/check.sh <file>` runs Vale, including its spelling check. The hook runs it after every edit to `en/chapters/`.
+- Editor agents: `en-beta-reader`, `en-line-editor`, and the shared `fact-checker`.
+- Build locally with `mdbook build en`, then `tools/build-epub.sh en`. Keep that order: mdBook clears `book/how-ai-makes-decisions-en/`, where the ebook also goes.
+- Art: `[Insert diagram: …]` marks each missing image. The website shows "Image coming" there and the ebook leaves it out. Openers have no text, so the Bengali art can be reused. Diagrams need English copies in `en/ebook/art/`.
+- Still to do: the art, an ebook cover, and publishing (add both build commands to `.github/workflows/pages.yml`).
 
 ## Setup on a new machine
 
-`brew install vale hunspell pandoc epubcheck`. Put `bn_BD.aff`/`bn_BD.dic` (GPL-2, from the "bn-BD spellchecker" Firefox add-on by Bangla Type Foundry) in `~/Library/Spelling/`.
+`brew install mdbook vale hunspell pandoc epubcheck`. Put `bn_BD.aff`/`bn_BD.dic` (GPL-2, from the "bn-BD spellchecker" Firefox add-on by Bangla Type Foundry) in `~/Library/Spelling/`.
 
 ## Skills
 

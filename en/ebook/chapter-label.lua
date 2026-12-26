@@ -6,6 +6,8 @@ function Pandoc(doc)
     local text = pandoc.utils.stringify(b)
     if b.t == "Para" and text:match("^Chapter %d+$") then
       label = text
+    elseif b.t == "Para" and text:match("^%[Insert diagram:") then
+      -- art that doesn't exist yet: leave it out of the ebook
     elseif b.t == "Header" and b.level == 1 and label then
       b.content = pandoc.List({pandoc.Str(label .. " — ")}) .. b.content
       label = nil
