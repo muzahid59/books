@@ -155,8 +155,8 @@ Each chapter keeps the shape: cold open → example first, then the name → **T
 - **Big false alarm:** the Super Flush. In the 15 minutes after the halftime show, NYC's water use spiked by the equivalent of 761,719 toilet flushes. The source is the NYC DEP's own post. Its hashtag names the performer, so cite it without quoting its text, and never name the performer in the book.
 - **Coordinated fakes:**
   - US v. Michael Smith spread bot streams thin "to avoid anomalous streaming as to any single song." He pleaded guilty and was sentenced to 18 months in 2026. Can be told as a heist, from his side.
-  - CopyCatch: Facebook's detector for bought likes. It hand-checked 22 of 22 clusters and all were fraud.
-- **Correlation isn't cause:** Google Flu Trends was "part flu detector, part winter detector" (critics' phrase, Lazer et al. 2014), which is why its builders had to filter out search terms like "high school basketball." Optional box: the beer-and-diapers myth.
+  - CopyCatch: Facebook's detector for bought likes. It hand-checked 22 of 22 clusters and all were fraud (5 from fake accounts, 17 from real accounts that had been compromised).
+- **Correlation isn't cause:** Google Flu Trends was "part flu detector, part winter detector" (critics' phrase, Lazer et al. 2014, about the **first version only**; they mostly blame the 2011–2013 errors on changes to Google's search engine), which is why its builders had to filter out search terms like "high school basketball." Optional box: the beer-and-diapers myth.
 - **Limit:** the model can say "unusual," but only Jen can say "that was me."
 - **Thread (home):** the Netflix Prize's hidden taste dimensions.
 - **Dropped:**
@@ -356,4 +356,4 @@ Each chapter keeps the shape: cold open → example first, then the name → **T
 
 | Ch | Spec | Fact-check | Draft | Reviewed | Approved |
 |---|---|---|---|---|---|
-| 00–11 | approved | done (spec level, Dec 2026) | 00–13 drafted | 04–11: beta, line edit and fact-check done (Dec 2026) | — |
+| 00–11 | approved | done (spec level, Dec 2026) | 00–13 drafted | 00–11: beta, line edit and fact-check done (Dec 2026); 12–13 not reviewed | — |

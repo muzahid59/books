@@ -12,25 +12,25 @@ Then one day a delivery truck stops at the corner. Same hiss. Max is at the door
 
 A week later, a friend's mom drives Sophia home at 5:15. No bus, no hiss. Sophia opens the door, and Max is asleep on the couch. He wasn't expecting her.
 
-This whole book is hiding in that dog. The few hundred afternoons are **data**. "Hiss, then Sophia" is a **pattern**. Running to the door before anyone is there is a **prediction**. And the delivery truck and the ride home? Those are **mistakes**, of two different kinds. The first is a false alarm. The second is a kind of day his data never included. You'll meet both kinds again and again.
+This whole book is hiding in that dog. The few hundred afternoons are **data**. "Hiss, then Sophia" is a **pattern**. Running to the door before anyone is there is a **prediction**. And the delivery truck and the ride home? Those are **mistakes**, of two different kinds. The first is a false alarm. The second is a miss, on a kind of day his data never included. You'll meet both kinds again and again.
 
 Notice what Max never does: he never asks *why* the hiss means Sophia. He doesn't know what a school bus is. He doesn't need to. The pattern works anyway, right up until the day it doesn't.
 
-Now imagine a machine version of Max. Instead of a few hundred afternoons with one family, it learns from millions of examples, and it never gets bored. Machines like that are what we call **artificial intelligence**, or **AI**.
+Now imagine a machine version of Max. Instead of a few hundred afternoons with one family, it learns from millions of examples, and it never gets bored. Machines like that are what most people mean today by **artificial intelligence**, or **AI**.
 
-You probably have one in your pocket. Start typing a text, and your keyboard predicts the next word before you get there. Hold your phone up, and it recognizes your face and unlocks. Finish a YouTube video, and the next one is already lined up. Nobody sat down and wrote rules for any of this. The machine learned it, from huge piles of examples, the way Max learned the hiss.
+You probably have one in your pocket. Start typing a text, and your keyboard predicts the next word before you get there. Hold your phone up, and it recognizes your face and unlocks. Finish a YouTube video, and the next one is already lined up. Nobody wrote a rule for every word, every face and every video. The machine learned, from huge piles of examples, the way Max learned the hiss.
 
 ## The part that isn't cute
 
-Max decides when to run to the door. Machines that learn the way he does now help decide much bigger things, and some of those decisions are about you.
+Max decides when to run to the door. Computers now help decide much bigger things, and some of those decisions are about you. Some of these systems learned from examples, the way he did. Others mostly check you against a list that people wrote.
 
-Apply for a loan with Upstart, an American lending company, and if you get the money, chances are no one at the company ever stepped in. Upstart says that in 2025, 91% of its loans were "fully automated, with no human intervention by Upstart."
+Apply for a loan through Upstart, an American company that matches borrowers with banks, and if you get the money, chances are no one at the company ever stepped in. Upstart says 91% of its loans in 2025 were fully automated, which it describes as "no human intervention by Upstart."
 
-Apply for a skilled job, and software may read your résumé before any person does. In a 2021 Harvard Business School study, 88% of employers agreed that qualified candidates for skilled jobs get "vetted out" of hiring because they don't match the exact criteria in a job description. The study points to that résumé-screening software.
+Apply for a job, and software may read your résumé before any person does. In a 2021 Harvard Business School study, 88% of employers agreed that qualified candidates for high-skill jobs get "vetted out" of hiring because they don't match the exact criteria in a job description. Most of the software that screens résumés, the study said, can drop anyone who misses certain criteria, whatever else they can do.
 
-Take a state test in Texas, or have a kid who does, and a computer gives the written answers their first score, including in reading. It has since late 2023, and people check only some of those answers. School districts asked for 2,758 reading scores to be rechecked in 2024, and 64,489 in 2026, even though a district pays $50 for every recheck that doesn't change the score. That's a lot of schools betting against the computer.
+Take a state test in Texas, or have a kid who does, and a computer gives the written answers their first score, including in reading. It has since late 2023, and people check only some of those answers. (The state says its scoring system isn't AI, though it was built from answers that people had already scored.) School districts asked for 2,758 reading scores to be rechecked in spring 2024, and 64,489 in spring 2026, even though a district pays $50 for every recheck that doesn't change the score. That's a lot of second looks.
 
-When Max gets it wrong, nobody minds. He gets a pat and goes back to the couch. When a machine gets it wrong, someone might lose a loan, a job interview or a grade, and often nobody can tell them why. You can't ask a dog to explain himself. Most of the time, you can't ask the machine either.
+When Max gets it wrong, nobody minds. He gets a pat and goes back to the couch. When a machine gets it wrong, someone might lose a loan, a job interview or a grade, and it can be hard to find out why. You can't ask a dog to explain himself. Often, you can't ask the machine either.
 
 This book is about getting to know that machine: how it learns, what it notices, where it slips, and who pays when it does.
 
@@ -52,4 +52,4 @@ First, how machines learn: from examples with the right answers, by finding grou
 
 When the Johnsons' TV gets it wrong on Friday movie night, offering a cartoon nobody has watched in years, they just keep scrolling. Most machine mistakes are like that: small, a little funny, easy to ignore. Some aren't.
 
-So let's start with a puzzle. Max couldn't predict the afternoon Sophia came home by car, because he'd never seen an afternoon like it. Yet every morning, the Johnsons' phone predicts how long the drive to school will take, on a morning it has never seen before. How?
+So let's start with a puzzle. Max couldn't predict the afternoon Sophia came home by car, because he'd never seen an afternoon like it. Yet the Johnsons' phone can predict how long the drive to school will take, on a morning it has never seen before. How?

@@ -15,15 +15,18 @@ The Johnsons aren't in here. I made them up.
 - 88% of employers agree that qualified candidates get "vetted out." Fuller, Raman, Sage-Gavin and Hines, *Hidden Workers: Untapped Talent*, Harvard Business School and Accenture, 2021. <https://www.hbs.edu/ris/Publication%20Files/hiddenworkers09032021_Fuller_white_paper_33a2047f-41dd-47b1-9a8d-bd08cf3bfa94.pdf>
 - Texas: how a computer scores written answers, and how many people check. *Hybrid Scoring Key Questions*, Texas Education Agency, 2024. <https://tea.texas.gov/data-reports/staar/hybrid-scoring-key-questions-2.pdf>
 - Texas: requests to recheck reading scores, from 2,758 to 64,489, and the $50 fee. Menchaca, *STAAR rescoring requests from Texas schools triple in one year*, The Texas Tribune, 2026. <https://www.texastribune.org/2026/10/07/staar-scores-computer-grading-texas-schools/>
+- Texas says its scoring engine isn't AI, and that it was built from about 3,000 hand-scored answers per question. *Hybrid Scoring Key Questions*, above.
 - Hide-and-seek agents found strategies their makers didn't know were possible. *Emergent tool use from multi-agent interaction*, OpenAI, 2019. <https://openai.com/index/emergent-tool-use/>
 - The same question takes more tokens in Tagalog than in English. See Chapter 7.
 
 ## Chapter 1
 
 - About 9 in 10 American homes have a thermostat. *2020 Residential Energy Consumption Survey, Table HC6.1*, US Energy Information Administration. <https://www.eia.gov/consumption/residential/data/2020/hc/pdf/HC%206.1.pdf>
+- Some thermostats learn. *How Nest thermostats learn*, Google Home and Nest Help. <https://support.google.com/googlehome/answer/9247510?hl=en>
 - How Google Maps predicts traffic; "over 97% of trips"; traffic down by up to 50% in 2020; trusting the last two to four weeks. *Google Maps 101: How AI helps predict traffic and determine routes*, Google, 2020. <https://blog.google/products-and-platforms/products/maps/google-maps-101-how-ai-helps-predict-traffic-and-determine-routes/>
 - Phones report how fast traffic is moving. *The bright side of sitting in traffic: Crowdsourcing road congestion data*, Google, 2009. <https://googleblog.blogspot.com/2009/08/bright-side-of-sitting-in-traffic.html>
 - 99 phones in a handcart. Simon Weckert, *Google Maps Hacks*, 2020. <https://www.simonweckert.com/googlemapshacks.html>
+- The red cart, the empty streets in Berlin, and Google Maps running on every phone. *Here's how an artist fooled Google Maps into creating virtual traffic jams*, Android Authority, 2020. <https://www.androidauthority.com/google-maps-hack-1079604/>
 - Google's reply about "traveling by wagon." *Google Maps "hack" creates virtual traffic jams*, 9to5Google, 2020. <https://9to5google.com/2020/02/04/google-maps-hack-virtual-traffic-jam/>
 - "Can machines think?" Turing, *Computing Machinery and Intelligence*, Mind 59(236), 1950. <https://academic.oup.com/mind/article/LIX/236/433/986238>
 - The proposal that named artificial intelligence. McCarthy, Minsky, Rochester and Shannon, *A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence*, 1955. <https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html>
@@ -31,13 +34,15 @@ The Johnsons aren't in here. I made them up.
 - AlexNet: two graphics cards, 15.3% against 26.2%. Krizhevsky, Sutskever and Hinton, *ImageNet Classification with Deep Convolutional Neural Networks*, NeurIPS, 2012. <https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf>
 - ChatGPT's launch, and the models behind it. *Introducing ChatGPT*, OpenAI, 2022. <https://openai.com/index/chatgpt/>
 - How many American adults have used ChatGPT: 18% in 2023, 34% in 2025. *ChatGPT use among Americans roughly doubled since 2023*, Pew Research Center, 2025. <https://www.pewresearch.org/short-reads/2025/06/25/34-of-us-adults-have-used-chatgpt-about-double-the-share-in-2023/>
+- About half of all websites are in English. *Usage statistics of content languages for websites*, W3Techs, December 2026. <https://w3techs.com/technologies/overview/content_language>
 - About 93% of the words GPT-3 learned from were English. *Languages by word count*, OpenAI (GitHub), 2020. <https://github.com/openai/gpt-3/blob/master/dataset_statistics/languages_by_word_count.csv>
 
 ## Chapter 2
 
 - Solving a CAPTCHA helps "build machine learning datasets." *reCAPTCHA*, Google, as the page looked on June 3, 2017 (Internet Archive). <https://web.archive.org/web/20170603110613/http://www.google.com:80/recaptcha/intro/invisible.html>
 - Photos on an iPhone has recognized what's in pictures since 2016. *A Multi-Task Neural Architecture for On-Device Scene Analysis*, Apple Machine Learning Research. <https://machinelearning.apple.com/research/on-device-scene-analysis>
-- ImageNet: "almost 50,000 workers from 167 countries." Fei-Fei Li, *How we're teaching computers to understand pictures*, TED, 2015. <https://www.ted.com/talks/fei_fei_li_how_we_re_teaching_computers_to_understand_pictures/transcript>
+- Streaming services learn from your thumbs. *How Netflix's Recommendations System Works*, Netflix Help Center. <https://help.netflix.com/en/node/100639>
+- ImageNet: "almost 50,000 workers from 167 countries." Fei-Fei Li, *How we're teaching computers to understand pictures*, TED, 2015. <https://www.ted.com/talks/fei_fei_li_how_we_re_teaching_computers_to_understand_pictures/transcript> (also: <https://engineering.stanford.edu/news/fei-fei-li-how-do-we-teach-computers-understand-visual-world>)
 - Workers in Kenya labeled violent text for OpenAI. Perrigo, *OpenAI Used Kenyan Workers on Less Than $2 Per Hour*, TIME, 2023. <https://time.com/6247678/openai-chatgpt-kenya-workers/>
 - iNaturalist's model learns from photos its community identified. *Which taxa are included in the computer vision suggestions?*, iNaturalist Help. <https://help.inaturalist.org/en/support/solutions/articles/151000170368>
 - The Texas scoring system was trained on student responses. *Scoring Process for STAAR Constructed Responses*, Texas Education Agency. <https://tea.texas.gov/data-reports/staar/scoring-process-staar-constructed-response-1.pdf>
@@ -50,17 +55,19 @@ The Johnsons aren't in here. I made them up.
 
 ## Chapter 3
 
-- 82% of adults have a credit card, and 16% had credit card fraud in the past year. *Economic Well-Being of US Households in 2025*, Federal Reserve, 2026. <https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-executive-summary.htm>
+- 82% of adults have a credit card. *Economic Well-Being of US Households in 2025: Credit*, Federal Reserve, 2026. <https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-credit.htm>
+- 16% of adults had credit card fraud in the past year. *Economic Well-Being of US Households in 2025*, Federal Reserve, 2026. <https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-executive-summary.htm>
+- How banks mix learning from reported fraud with spotting what's unusual. *5 Keys to Using AI and Machine Learning in Fraud Detection*, FICO. <https://www.fico.com/blogs/5-keys-using-ai-and-machine-learning-fraud-detection>
 - The Netflix Prize: $1 million, thousands of teams, and the winner. *Netflix Awards $1 Million Netflix Prize and Announces Second $1 Million Challenge*, Netflix, 2009. <https://www.vizio.com/en/press/2009/sep/NetflixAwards1MillionNetflixPrizeandAnnouncesSecond1MillionChallenge>
 - The hidden scores for movies and viewers. Koren, Bell and Volinsky, *Matrix Factorization Techniques for Recommender Systems*, Computer 42(8), 2009. <https://doi.org/10.1109/MC.2009.263> (free copy: <https://gwern.net/doc/ai/tabular/2009-koren.pdf>)
 - Michael Smith and the AI songs: the charges. *North Carolina Musician Charged with Music Streaming Fraud Aided by Artificial Intelligence*, US Department of Justice, 2024. <https://www.justice.gov/usao-sdny/pr/north-carolina-musician-charged-music-streaming-fraud-aided-artificial-intelligence>
 - The indictment, with the "anomalous streaming" quote: <https://www.justice.gov/usao-sdny/media/1366241/dl>
 - Smith's guilty plea and 18-month sentence. *North Carolina Man Sentenced to 18 Months in Prison for Super Intelligence-Assisted Music Streaming Fraud*, US Department of Justice, 2026. <https://www.justice.gov/usao-sdny/pr/north-carolina-man-sentenced-18-months-prison-super-intelligence-assisted-music>
-- Facebook's detector for bought likes, and the 22 groups checked by hand. Beutel, Xu, Guruswami, Palow and Faloutsos, *CopyCatch: Stopping Group Attacks by Spotting Lockstep Behavior in Social Networks*, WWW, 2013. <https://alexbeutel.com/papers/www2013_copycatch.pdf>
-- 15% of cardholders wrongly declined, from a 2014 industry survey. *False-Positive Card Declines Push Consumers to Abandon Issuers and Merchants*, Javelin Strategy & Research, 2015. <https://javelinstrategy.com/press-release/false-positive-card-declines-push-consumers-abandon-issuers-and-merchants>
-- 761,719 flushes. NYC Department of Environmental Protection, post on X, February 9, 2026. <https://x.com/NYCWater/status/2020982316357603342>
-- How Google Flu Trends was built, from 50 million search terms. Ginsberg and others, *Detecting influenza epidemics using search engine query data*, Nature 457, 2009. <https://www.nature.com/articles/nature07634>
-- High school basketball, the "winter detector," and 100 of 108 weeks. Lazer, Kennedy, King and Vespignani, *The Parable of Google Flu: Traps in Big Data Analysis*, Science 343, 2014. <https://gking.harvard.edu/files/gking/files/0314policyforumff.pdf>
+- The detector for bought likes, and the 22 groups checked by hand. Beutel, Xu, Guruswami, Palow and Faloutsos, *CopyCatch: Stopping Group Attacks by Spotting Lockstep Behavior in Social Networks*, WWW, 2013. <https://alexbeutel.com/papers/www2013_copycatch.pdf>
+- 15% of cardholders wrongly declined, from a 2014 industry survey. *False-Positive Card Declines Push Consumers to Abandon Issuers and Merchants*, Javelin Strategy & Research, 2015. <https://javelinstrategy.com/press-release/false-positive-card-declines-push-consumers-abandon-issuers-and-merchants> The survey date is on the report's page: <https://javelinstrategy.com/research/future-proofing-card-authorization>
+- 761,719 flushes. NYC Department of Environmental Protection, post on X, February 9, 2026. <https://x.com/NYCWater/status/2020982316357603342> (also reported by CBS New York: <https://www.cbsnews.com/newyork/news/bad-bunnys-super-bowl-performance-nyc-water-usage/>)
+- How Google Flu Trends was built, from 50 million search terms. Ginsberg and others, *Detecting influenza epidemics using search engine query data*, Nature 457, 2009. <https://www.nature.com/articles/nature07634> (free copy: <https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/34503.pdf>)
+- High school basketball, the "winter detector," 100 of 108 weeks, and what probably caused them. Lazer, Kennedy, King and Vespignani, *The Parable of Google Flu: Traps in Big Data Analysis*, Science 343, 2014. <https://gking.harvard.edu/files/gking/files/0314policyforumff.pdf>
 
 ## Chapter 4
 
