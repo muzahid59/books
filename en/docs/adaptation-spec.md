@@ -30,7 +30,7 @@ Names follow the fact sheet's §11: common names for each generation, chosen so 
 | Role | Placeholder | Age | What they carry |
 |---|---|---|---|
 | Teen | **Sophia** | 16, sophomore, learner's permit | Main point of view. Has an iPhone (87% of teens do), uses YouTube and ChatGPT for homework. |
-| Younger brother | **Mason** | 12, 7th grade | The gamer (ch 4), prints Sophia's photo to fool her phone (ch 6), gets the red flag (ch 9), plays the free game (ch 11). |
+| Younger brother | **Mason** | 12, 7th grade | The gamer (ch 4), prints Sophia's photo to fool her phone (ch 6), gets the red flag (ch 9), plays the free game and keeps score (ch 11). |
 | Mom | **Jennifer (Jen)** | mid-40s, nurse | Credit card, fraud text (ch 3), mammogram and credit limit (ch 8), Facebook, picks movie night (ch 5). |
 | Dad | **Mike** | mid-40s, retail store manager | Android phone (ch 6). Checks Maps every morning (ch 1). The car's driving data raises his insurance (ch 11). |
 | Grandma | **Linda** | 70s | Gets a voice-clone scare (ch 6). Her speech gets misheard by the voice assistant (ch 9). Hosts Thanksgiving (ch 10). |
@@ -83,7 +83,7 @@ The Netflix facts above are **new**. The research agents didn't check them, so t
 | Deepfakes | 06 | 11 (voice clones, briefly) |
 | AI-text detectors | 10 | — |
 | Ofqual 2020 | dropped (one optional line in 09) | — |
-| COPPA / Epic Games | 11 | — |
+| COPPA / Google Gemini | 11 | — |
 
 ---
 
@@ -314,25 +314,28 @@ Each chapter keeps the shape: cold open → example first, then the name → **T
 - **Hook** into privacy: Jen's weather app knows she's at Linda's.
 
 ### 11 Data privacy (`11_data_privacy.md`)
-- **Scene:** one day of the Johnsons' data trail. Each stop has a real US case:
-  - **Weather app, "always":** the NYT 2018 location story, plus FTC actions against X-Mode, Gravy (17B signals a day) and Mobilewalla. Leave out the reproductive-clinic detail.
-  - **Mike's car:** GM/OnStar sold driving data that reached insurers (FTC order, finalized Jan 2026). GM neither admitted nor denied it.
-  - **Card tap at lunch.**
-  - **YouTube:** point back to ch 4.
-  - **Mason's free game:** Epic/Fortnite, a $275M COPPA penalty plus $245M in refunds for dark patterns.
-  - **10:30 p.m., Sophia's chatbot confession:** the 2025 ChatGPT shared-links indexing incident and Meta AI's public feed. Find primary statements.
-- **Thread (home):** the Netflix Prize re-identification.
+- **Cold open:** a dot on a map with no name. The reader works out that it's Jen, then meets the real version: the NYT 2018 location story. Leave the teacher's name out. The reprint says she let the paper review her data, not that she agreed to be named.
+- **Scene:** Mason's game, the Friday after Thanksgiving. Every time a company learns something about a Johnson, it's a point on the fridge (9, then 41, then 58). Each stop has a real US case:
+  - **Weather app, "always":** the NYT app tests (20 apps, 17 sent exact locations, one reached 40 companies), and Mobilewalla, which the FTC said kept ad-auction data even when it lost (500M+ IDs, from auctions *and* other sources). X-Mode and Gravy were left out.
+  - **Mike's car:** an insurance report full of Sophia's hard braking. GM/OnStar (FTC order, final Jan 2026): GM neither admitted nor denied it, and stopped selling in March 2024, so never name Mike's car. The consent rule has exceptions. The NYT driver called *himself* careful.
+  - **Mason's free game:** he picks 1987 as his birth year. A general-audience game may rely on that; one made for children may not.
+  - **Google Gemini (FTC, Dec 16, 2026):** on by default for under-13s, $1 billion, the largest COPPA amount. **Replaced Epic/Fortnite** (no longer the biggest, and not about AI). It's a proposed order. **Before printing, check that the judge approved it** and open Google's full statement: its response is known only from summaries of Reuters.
+  - **10:30 p.m., Sophia's chatbot confession:** never say what she typed. The 2025 ChatGPT shared-links incident. Meta AI's public feed was **cut from the draft**. Don't say a shared link survives deleting the chat, as the research file does: OpenAI's help page says otherwise.
+  - **Linda's DNA kit:** 23andMe (bankruptcy March 2025, $305M, about 1.9 million deleted accounts). Its privacy statement had allowed a sale since 2007 (court opinion, p. 4).
+  - The card tap and YouTube stops were **cut** to keep the day from becoming a list.
+- **Thread (home):** the Netflix Prize re-identification. The 99% result (8 movies, 2 wrong, dates within 14 days) assumes you know her *ratings* too, so say "what she thought of them". Cite the IEEE version. The two-movie figure (68%) was cut.
 - **Consent:**
-  - Pew 2023: 56% click "agree" without reading, and 67% understand little about what companies do with their data.
+  - Pew 2023: 56% always, almost always or often click "agree" without reading.
   - NameDrop: 98% missed the first-born-child clause.
 - **Laws:**
   - No comprehensive federal privacy law.
-  - About 19 states have one in effect, by IAPP's method (count the rows on the tracker before printing).
-  - California's DROP: one-click deletion from data brokers.
-  - COPPA, updated in 2025. It stops at 13 *for now*. COPPA 2.0 (under 17) and the KIDS Act (under 18) have each passed one chamber, so check the status before printing.
-  - GDPR for comparison.
-- **Settings:** iPhone location and Precise Location; Tracking (it can't be turned on for under-18s); Android location and deleting the advertising ID; ChatGPT data controls. Say "or search Settings for…"
-- **Close:** 23andMe's DNA data sold in bankruptcy: where will this data be in ten years?
+  - More than 20 states have passed one (23, or 24 with Florida); 19 or 20 are in effect. Recount before printing.
+  - California's DROP: residents only, 600+ brokers, with exemptions, so say "most of what they've collected".
+  - COPPA stops at 13. COPPA 2.0 and the KIDS Act each passed one chamber and hadn't become law in Dec 2026. Unfinished bills die in January 2027, so check before printing.
+  - GDPR for comparison, in one sentence.
+- **Settings:** iPhone location and Precise Location; Tracking (it can't be turned on for under-18s); Android advertising ID; ChatGPT data controls; free copies of insurance reports.
+- **One test to remember:** "Does it need this to do what I came for?"
+- **Close (whole book):** Mason asks whether Max counts. Back to the hiss at the door from the Introduction.
 
 ### 12 Glossary / 13 References
 - **Glossary:** written from the final chapters, in English alphabetical order, each entry pointing to its chapter.
@@ -353,4 +356,4 @@ Each chapter keeps the shape: cold open → example first, then the name → **T
 
 | Ch | Spec | Fact-check | Draft | Reviewed | Approved |
 |---|---|---|---|---|---|
-| 00–11 | approved | done (spec level, Dec 2026) | 00–10 drafted | 04–10: beta, line edit and fact-check done (Dec 2026) | — |
+| 00–11 | approved | done (spec level, Dec 2026) | 00–11 drafted | 04–11: beta, line edit and fact-check done (Dec 2026) | — |
