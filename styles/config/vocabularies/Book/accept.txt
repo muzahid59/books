@@ -4,7 +4,7 @@ Arup
 backprop
 [Bb]ackpropagation
 cercano
-chatbots?
+[Cc]hatbots?
 ChatGPT
 CopyCatch
 Dartmouth
@@ -28,7 +28,7 @@ Nasaan
 Navajo
 Netflix
 ospital
-overfitting
+[Oo]verfitting
 Perceptron
 pinakamalapit
 reCAPTCHA

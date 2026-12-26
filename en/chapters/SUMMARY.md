@@ -15,4 +15,5 @@
 - [Chapter 10 — The Future and You](10_the_future_and_you.md)
 - [Chapter 11 — Data Privacy](11_data_privacy.md)
 
+[Glossary](12_glossary.md)
 [References](13_references.md)
