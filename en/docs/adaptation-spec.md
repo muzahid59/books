@@ -356,4 +356,4 @@ Each chapter keeps the shape: cold open → example first, then the name → **T
 
 | Ch | Spec | Fact-check | Draft | Reviewed | Approved |
 |---|---|---|---|---|---|
-| 00–11 | approved | done (spec level, Dec 2026) | 00–11 drafted | 04–11: beta, line edit and fact-check done (Dec 2026) | — |
+| 00–11 | approved | done (spec level, Dec 2026) | 00–11 and 13 drafted | 04–11: beta, line edit and fact-check done (Dec 2026) | — |

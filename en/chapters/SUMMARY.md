@@ -14,3 +14,5 @@
 - [Chapter 9 — Bias, Fairness, and Who Decides](09_bias_and_fairness.md)
 - [Chapter 10 — The Future and You](10_the_future_and_you.md)
 - [Chapter 11 — Data Privacy](11_data_privacy.md)
+
+[References](13_references.md)
