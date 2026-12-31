@@ -30,6 +30,7 @@
     <path d="M-140 -40 C-140 -140 50 -150 76 -50 L70 0 H-100 Q-140 0 -140 -40z" fill="var(--dog)"/>
     <path d="M-60 -4 C-70 -60 -10 -70 14 -30" fill="none"/>
     <path d="M44 -62 C60 -104 118 -98 124 -56 L152 -36 Q160 -4 128 0 H60 Q28 -14 44 -62z" fill="var(--dog)"/>
+    <path d="M37 -62 Q22 -20 46 -10" fill="none" stroke="var(--blue)" stroke-width="13"/>
     <path d="M60 -86 C28 -78 26 -30 44 -10 C62 -8 72 -34 74 -62z" fill="var(--dog-dark)"/>
     <path d="M96 -50 q10 9 21 1" fill="none" stroke-width="5"/><circle cx="150" cy="-30" r="9" fill="var(--ink)" stroke="none"/>
     <path d="M-136 -26 C-176 -30 -172 6 -140 0 H-90" fill="var(--dog)"/>

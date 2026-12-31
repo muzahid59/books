@@ -1,10 +1,10 @@
 # Introduction
 
-![Max the dog sits at the front door with his nose to the glass and his tail wagging. Outside, a yellow school bus has stopped.](images/00-opener.png)
+![Max the dog lies on a rug at the front door with his head down, as if he'd been asleep. Now one ear has lifted, his eye is open and his tail is wagging. Through the window, a yellow school bus is just pulling up, and the hiss of its brakes travels toward him in blue waves. Nobody is at the door yet, but a yellow thought bubble shows who Max expects: Sophia, smiling as she walks home with her ponytail swinging, in a white shirt and a blue pleated skirt, one hand on the strap of her red backpack.](images/00-opener.png)
 
 *How AI Makes Decisions*
 
-Every school day, at about 3:40, the Johnsons' dog is already at the front door. Max sits with his nose against the glass and his tail sweeping the floor. Sophia isn't home yet. The bus hasn't even stopped.
+Every school day, at about 3:40, the Johnsons' dog is already at the front door. Max lies with his nose against the glass and his tail sweeping the floor. Sophia isn't home yet. The bus hasn't even stopped.
 
 Nobody taught him this. For two years, on a few hundred afternoons, the bus brakes have let out a long hiss at the corner, and a minute later Sophia has walked in. Somewhere along the way, Max stopped waiting to see her. Now the hiss is enough.
 

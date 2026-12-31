@@ -60,8 +60,8 @@ Read this before writing or editing any chapter. The content plan (scenes, cast,
 ## Art
 
 - **Max carries the book.** He's on the cover, on the first page, and on the last one, where the street is empty.
-- **Yellow means "the prediction"** and nothing else: the bus Max expects, "19 min", the keyboard's three words, the dot in Phoenix. The one exception is Chapter 9's class list, where the text itself names green, yellow and red dots.
-- **No faces.** Show the object the decision appears on: a text, a form, a list, a map. The Johnsons aren't given a particular background, and drawing them would do that.
+- **Yellow means "the prediction"** and nothing else: the bus Max expects, his thought of Sophia, "19 min", the keyboard's three words, the dot in Phoenix. The one exception is Chapter 9's class list, where the text itself names green, yellow and red dots.
+- **No faces.** Show the object the decision appears on: a text, a form, a list, a map. The Johnsons aren't given a particular background, and drawing them would do that. The one person drawn is Sophia, in Max's thought in the Introduction: a simple smile, and her skin is the bubble's yellow, so she isn't given a background either.
 - **No invented facts.** Numbers in an image must match the chapter. If the text gives two prices, draw two phones. Label made-up numbers as made up when the text around the image doesn't.
 - Text in diagrams is about 34px or larger on the 1600px canvas, so it can still be read on a phone.
 
