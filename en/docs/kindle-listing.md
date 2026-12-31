@@ -11,12 +11,12 @@ What to paste into KDP. **Status:** draft, not yet approved by the author or upl
 | Subtitle | A Guide for Curious Minds |
 | Author | Muzahidul Islam |
 | Publishing rights | I own the copyright and hold the necessary publishing rights |
-| Reading age | 13–17 (KDP's teen band; needed for the teen categories) |
+| Reading age | leave blank, so the book isn't shown as a teen-only title. KDP's top band is 13–17, with no "13 to adult". The cost: it probably won't get the teen categories. |
 | ISBN | leave blank |
 | Manuscript | `book/how-ai-makes-decisions-en/how-ai-makes-decisions-en.epub` |
 | Cover | `en/ebook/cover.jpg` |
-| KDP Select | **No.** The book is free to read on the website, which Select doesn't allow. |
-| Price | $2.99, 70% royalty |
+| KDP Select | **Not yet: leave it unticked.** Select needs the ebook to be only on Amazon. First take the English website down, make the English text on GitHub private, and check that you hold exclusive rights, including to any AI-made parts. |
+| Price | $4.99, 70% royalty (about $3.20 a sale before tax). The 70% rate allows $2.99 to $12.99. |
 | AI-generated content | **Author to answer**, separately for text and images. KDP counts anything an AI tool created, even after heavy editing. |
 
 ## Description
@@ -57,9 +57,9 @@ KDP allows seven.
 
 KDP allows three, and the choices depend on the marketplace and audience you set first. Pick the closest match to each:
 
-1. Teen & Young Adult: computers or technology, nonfiction
-2. Teen & Young Adult: science and technology, or social topics
-3. Computers & Technology: artificial intelligence, if KDP offers it next to the teen categories. Otherwise, a third teen category.
+1. Computers & Technology: artificial intelligence
+2. Computers & Technology: a beginner's or general introduction
+3. Science or social sciences: technology and society
 
 ## Recheck before upload
 
