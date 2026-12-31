@@ -1,6 +1,6 @@
 # Kindle listing: How AI Makes Decisions (US English edition)
 
-What to paste into KDP. **Status:** description approved by the author (31 Dec 2026). The AI-content answer is still open. Not uploaded.
+What to paste into KDP. **Status:** description approved by the author (31 Dec 2026). Not uploaded.
 
 ## Book details
 
@@ -17,7 +17,7 @@ What to paste into KDP. **Status:** description approved by the author (31 Dec 2
 | Cover | `en/ebook/cover.jpg` |
 | KDP Select | **Not yet: leave it unticked.** Select needs the ebook to be only on Amazon. First take the English website down, make the English text on GitHub private, and check that you hold exclusive rights, including to any AI-made parts. |
 | Price | $4.99, 70% royalty (about $3.20 a sale before tax). The 70% rate allows $2.99 to $12.99. |
-| AI-generated content | **Author to answer**, separately for text and images. KDP counts anything an AI tool created, even after heavy editing. |
+| AI-generated content | **Yes, for both text and images** (tool: Claude). The author gave the ideas and examples, and Claude wrote the text and drew the art. KDP counts anything an AI tool created, even after heavy editing. |
 
 ## Description
 
