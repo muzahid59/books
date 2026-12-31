@@ -358,4 +358,4 @@ Each chapter keeps the shape: cold open → example first, then the name → **T
 
 | Ch | Spec | Fact-check | Draft | Reviewed | Approved |
 |---|---|---|---|---|---|
-| 00–11 | approved | done (spec level, Dec 2026) | 00–13 drafted | 00–11: beta, line edit and fact-check done (Dec 2026); 12: checked against the chapters; 13: checked against the chapters and sources, about 30 of them by search only because the sites block automated access (31 Dec 2026) | 3 (31 Dec 2026) |
+| 00–11 | approved | done (spec level, Dec 2026) | 00–13 drafted | 00–11: beta, line edit and fact-check done (Dec 2026); 12: checked against the chapters; 13: checked against the chapters and sources, about 30 of them by search only because the sites block automated access (31 Dec 2026) | 00–03 (31 Dec 2026) |

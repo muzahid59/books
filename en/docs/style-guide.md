@@ -2,7 +2,7 @@
 
 Read this before writing or editing any chapter. The content plan (scenes, cast, cases) is in `en/docs/adaptation-spec.md`.
 
-**Tuning fork:** the opening of `en/chapters/00_introduction.md`, once the author approves it.
+**Tuning fork:** the opening of `en/chapters/00_introduction.md`.
 
 ## Voice
 
