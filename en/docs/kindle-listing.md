@@ -1,6 +1,6 @@
 # Kindle listing: How AI Makes Decisions (US English edition)
 
-What to paste into KDP. **Status:** draft, not yet approved by the author or uploaded.
+What to paste into KDP. **Status:** description approved by the author (31 Dec 2026). The AI-content answer is still open. Not uploaded.
 
 ## Book details
 

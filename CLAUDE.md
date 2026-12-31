@@ -1,6 +1,6 @@
 # Book: এআই কীভাবে সিদ্ধান্ত নেয় (How AI Makes Decisions)
 
-A book explaining how AI makes decisions to a general audience, mainly readers aged 14–18. Both editions are published: Bengali is finished, and English went live on 31 Dec 2026 with its own art. The author has approved the English introduction and Chapters 1–11, but not yet the glossary or references.
+A book explaining how AI makes decisions to a general audience, mainly readers aged 14–18. Both editions are published: Bengali is finished, and English went live on 31 Dec 2026 with its own art. The author has approved the whole English edition.
 
 ## Project Structure
 
