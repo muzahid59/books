@@ -82,6 +82,8 @@ Forgot what a word means? Look it up here. The chapter in parentheses is where i
 
 **Machine learning.** Letting a computer find the patterns in examples by itself, instead of writing the rules for it. (Chapter 1)
 
+**Miss.** When a machine stays quiet about something it should have caught. It's the opposite mistake from a false alarm. Max was asleep on the couch the day a friend's mom drove Sophia home. (Introduction, Chapter 9)
+
 **Model.** What's left when the training is done: an AI that has learned one particular job. (Chapter 2)
 
 **Neural network.** Nodes feeding other nodes, in layers. It learns by adjusting its weights after each mistake. The idea was loosely inspired by the brain. (Chapter 5)

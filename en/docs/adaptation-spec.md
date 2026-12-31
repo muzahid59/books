@@ -7,7 +7,7 @@ This is the content plan for every chapter of the English edition. It's built fr
 
 This spec records the **choices**. The research files hold the evidence and the alternatives. Each case cited here has its primary source in the research file for its chapter.
 
-**Status:** author decisions recorded (Dec 2026). Ready for drafting.
+**Status:** drafted and published (31 Dec 2026). Chapter status is in the table at the end.
 
 ## Decisions already made
 
@@ -352,10 +352,10 @@ Each chapter keeps the shape: cold open → example first, then the name → **T
    - Call the FDA list "the FDA's public list of AI medical devices" and cite the current URL.
    - Cite the NYC DEP Super Flush post for its number only. Don't quote it and don't name the performer.
 
-5. **Art (26 Dec 2026):** an independent set for this edition. Max is the through-line, yellow means "the prediction", and no faces are drawn. See **Art** in the style guide.
+5. **Art (26 Dec 2026):** an independent set for this edition. Max is the through-line, yellow means "the prediction", and no faces are drawn except Sophia's, in Max's thought in the Introduction. See **Art** in the style guide.
 
 ## Status
 
 | Ch | Spec | Fact-check | Draft | Reviewed | Approved |
 |---|---|---|---|---|---|
-| 00–11 | approved | done (spec level, Dec 2026) | 00–13 drafted | 00–11: beta, line edit and fact-check done (Dec 2026); 12–13 not reviewed | — |
+| 00–11 | approved | done (spec level, Dec 2026) | 00–13 drafted | 00–11: beta, line edit and fact-check done (Dec 2026); 12: checked against the chapters; 13: checked against the chapters and sources, about 30 of them by search only because the sites block automated access (31 Dec 2026) | — |

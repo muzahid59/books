@@ -1,6 +1,6 @@
 # Book: এআই কীভাবে সিদ্ধান্ত নেয় (How AI Makes Decisions)
 
-A book explaining how AI makes decisions to a general audience, mainly readers aged 14–18. The Bengali edition is finished and published. The English edition has a full draft with its own art, and isn't published yet.
+A book explaining how AI makes decisions to a general audience, mainly readers aged 14–18. Both editions are published: Bengali is finished, and English went live on 31 Dec 2026 with its own art. The author hasn't yet signed off the English chapters.
 
 ## Project Structure
 
@@ -16,7 +16,7 @@ bn/                      Bengali edition (finished, published)
   docs/                  style-guide.md, revision-spec.md
   wordlist.txt           accepted words for the Hunspell check
   এআই_…_Bengali.docx     legacy master manuscript, no longer the source
-en/                      English edition (full draft, not published), same layout as bn/
+en/                      English edition (published), same layout as bn/
 tools/                   shared scripts; build/render take the edition as their first argument
 styles/                  Vale rules (Bangla/, English/); .vale.ini maps each edition's chapters to them
 .claude/agents/          editor agents (en-* are for the English edition)
@@ -45,7 +45,7 @@ book/                    build output (git-ignored)
 - Editor agents: `en-beta-reader`, `en-line-editor`, and the shared `fact-checker`.
 - Build locally with `mdbook build en`, then `tools/build-epub.sh en`. Keep that order: mdBook clears `book/how-ai-makes-decisions-en/`, where the ebook also goes.
 - Art: its own set, not shared with `bn/`. Rules are in the style guide's **Art** section. Each image is a page in `en/ebook/art/` using `art.css` and the shared drawings in `parts.svg` (Max, the door, the bus). Render with `tools/render-art.sh en [name ...]`. `[Insert diagram: …]` still works as a placeholder for a missing image: the website shows "Image coming" and the ebook leaves it out.
-- Website: `pages.yml` builds this edition too, so it goes live at https://muzahid59.github.io/books/how-ai-makes-decisions-en/ on the first push to `main` that includes it. The site's front page still redirects to the Bengali edition.
+- Website: every push to `main` publishes this edition too, at https://muzahid59.github.io/books/how-ai-makes-decisions-en/. The site's front page still redirects to the Bengali edition.
 
 ## Setup on a new machine
 

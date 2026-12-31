@@ -1,5 +1,5 @@
 /* Shared palette and type for every image in the English edition. Each art page renders at its own fixed size.
-   Yellow means "the prediction" and nothing else (Chapter 9's class list is the one exception). No faces. */
+   Yellow means "the prediction" and nothing else (Chapter 9's class list is the one exception). No faces, except Sophia's in 00-opener. */
 :root {
   --paper: #faf8f3;
   --wall: #dbe4e8;
