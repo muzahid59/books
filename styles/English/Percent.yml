@@ -1,0 +1,5 @@
+extends: existence
+message: "Use '%' with numerals: '%s'"
+level: warning
+tokens:
+  - '\d+(\.\d+)? percent\b'

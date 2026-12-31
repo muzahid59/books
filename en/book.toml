@@ -1,0 +1,15 @@
+[book]
+title = "How AI Makes Decisions"
+language = "en"
+src = "chapters"
+
+[build]
+build-dir = "../book/how-ai-makes-decisions-en"
+create-missing = false
+
+[output.html]
+default-theme = "light"
+no-section-label = true
+preferred-dark-theme = "navy"
+additional-css = ["site/book.css"]
+additional-js = ["site/book.js"]

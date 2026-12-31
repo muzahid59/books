@@ -11,7 +11,7 @@ mkdir -p "$site"
 chapters=$(grep -o '([^)]*\.md)' "$lang/chapters/SUMMARY.md" | tr -d '()' | grep -v '^00_title.md$' | sed "s|^|$lang/chapters/|")
 cover=""
 [ -f "$lang/ebook/cover.jpg" ] && cover="--epub-cover-image=$lang/ebook/cover.jpg"
-fonts=$(for f in "$lang"/ebook/fonts/*.ttf; do echo "--epub-embed-font=$f"; done)
+fonts=$(for f in "$lang"/ebook/fonts/*.ttf; do if [ -f "$f" ]; then echo "--epub-embed-font=$f"; fi; done)
 IFS='
 '
 pandoc "$lang/ebook/copyright.md" $chapters $cover $fonts \
