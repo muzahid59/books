@@ -44,6 +44,7 @@ book/                    build output (git-ignored)
 - `tools/check.sh <file>` runs Vale, including its spelling check. The hook runs it after every edit to `en/chapters/`.
 - Editor agents: `en-beta-reader`, `en-line-editor`, and the shared `fact-checker`.
 - Build locally with `mdbook build en`, then `tools/build-epub.sh en`. Keep that order: mdBook clears `book/how-ai-makes-decisions-en/`, where the ebook also goes.
+- Ebook: going on sale on Kindle, so CI doesn't build it and the website doesn't link to it. Don't add a free download back. The store listing and the facts to recheck before each upload are in `en/docs/kindle-listing.md`.
 - Art: its own set, not shared with `bn/`. Rules are in the style guide's **Art** section. Each image is a page in `en/ebook/art/` using `art.css` and the shared drawings in `parts.svg` (Max, the door, the bus). Render with `tools/render-art.sh en [name ...]`. `[Insert diagram: …]` still works as a placeholder for a missing image: the website shows "Image coming" and the ebook leaves it out.
 - Website: every push to `main` publishes this edition too, at https://muzahid59.github.io/books/how-ai-makes-decisions-en/. The site's front page still redirects to the Bengali edition.
 
