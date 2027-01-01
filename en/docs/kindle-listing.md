@@ -63,11 +63,11 @@ KDP allows three, and the choices depend on the marketplace and audience you set
 
 ## Recheck before upload
 
-Last checked 31 Dec 2026, by web search. All four passages still hold as written, so none was changed.
+Checked 31 Dec 2026 by web search, unless the row says otherwise. All four passages still hold as written, so none was changed.
 
 | Chapter | The book says | Found | Recheck |
 |---|---|---|---|
 | 8 | The Workday case is in court, and no court has decided who's right | No ruling on discrimination. Hearing set for March 9, 2027. | After March 9, 2027 |
-| 11 | A judge still has to approve the Google Gemini deal | No report of approval (No. 5:26-cv-16100, N.D. Cal.) | On upload day |
-| 11 | No bill to cover older teens had become law at the end of 2026 | No report of one. Latest dated status found was Nov 18, 2026, and congress.gov blocked a direct check. | On upload day: S.836 and H.R.7757 on congress.gov |
+| 11 | A judge still has to approve the Google Gemini deal | No report of approval as of 1 Jan 2027, but the newest coverage is from December and the docket wasn't checked (No. 5:26-cv-16100, N.D. Cal.) | On upload day |
+| 11 | No bill to cover older teens had become law at the end of 2026 | Confirmed on congress.gov, 1 Jan 2027. S.836 passed only the Senate (last action Mar 16, 2026) and H.R.7757 passed only the House (last action Jul 13, 2026). | Done. The claim is dated, so it stays true |
 | 11 | More than 20 states have passed broader privacy laws | 23, or 24 with Florida. 21 or 22 are in effect from Jan 1, 2027. | Yearly |
