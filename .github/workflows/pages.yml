@@ -27,7 +27,6 @@ jobs:
       - run: ./mdbook build bn
       - run: ./mdbook build en
       - run: sudo apt-get install -y pandoc && tools/build-epub.sh bn
-      - run: tools/build-epub.sh en
       - run: echo '<meta http-equiv="refresh" content="0; url=how-ai-makes-decisions/">' > book/index.html
       - uses: actions/upload-pages-artifact@v5
         with:
