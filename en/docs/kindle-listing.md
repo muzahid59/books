@@ -1,6 +1,6 @@
 # Kindle listing: How AI Makes Decisions (US English edition)
 
-What to paste into KDP. **Status:** description approved by the author (31 Dec 2026). Not uploaded.
+What to paste into KDP. **Status:** description approved by the author (31 Dec 2026). Submitted to KDP on 1 Jan 2027; in review.
 
 ## Book details
 
@@ -17,7 +17,10 @@ What to paste into KDP. **Status:** description approved by the author (31 Dec 2
 | Cover | `en/ebook/cover.jpg` |
 | KDP Select | **Not yet: leave it unticked.** Select needs the ebook to be only on Amazon. First take the English website down, make the English text on GitHub private, and check that you hold exclusive rights, including to any AI-made parts. |
 | Price | $4.99, 70% royalty (about $3.20 a sale before tax). The 70% rate allows $2.99 to $12.99. |
-| AI-generated content | **Yes, for both text and images** (tool: Claude). The author gave the ideas and examples, and Claude wrote the text and drew the art. KDP counts anything an AI tool created, even after heavy editing. |
+| AI-generated content | **Yes, for both text and images** (tool: Claude). The author gave the ideas and examples, and Claude wrote the text and drew the art. KDP counts anything an AI tool created, even after heavy editing. Declared on 1 Jan 2027, as the author answered: text, entire work with minimal or no editing; images, many with extensive editing; translations, none. |
+| DRM | No. Buyers can download the book as a PDF or EPUB. |
+| Territories | All (worldwide rights), with Amazon.com as the primary marketplace |
+| Image accessibility | All informative images include alternative text |
 
 ## Description
 
@@ -55,11 +58,11 @@ KDP allows seven.
 
 ## Categories
 
-KDP allows three, and the choices depend on the marketplace and audience you set first. Pick the closest match to each:
+KDP allows three. Chosen on 1 Jan 2027, all under Kindle Books › Computers & Technology:
 
-1. Computers & Technology: artificial intelligence
-2. Computers & Technology: a beginner's or general introduction
-3. Science or social sciences: technology and society
+1. Computer Science › Artificial Intelligence › AI & Semantics
+2. Tech Culture & Computer Literacy › Computer Literacy
+3. Tech Culture & Computer Literacy › Social Aspects
 
 ## Recheck before upload
 
